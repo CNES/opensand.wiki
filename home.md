@@ -1,7 +1,3 @@
----
-title: OpenSAND
----
-
 # OpenSAND
 
 This Wiki describes the OpenSAND emulated satcom features.
