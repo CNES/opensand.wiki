@@ -1,4 +1,6 @@
-<!-- --- title: OpenSAND  -->
+---
+title: OpenSAND
+---
 
 # OpenSAND
 
