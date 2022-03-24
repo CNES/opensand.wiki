@@ -1,1 +1,0 @@
-This pages describes system features.
