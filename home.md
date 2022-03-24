@@ -1,8 +1,8 @@
 This Wiki describes the OpenSAND emulated satcom features.
 
 
-[Access features](/access/access-features.md)
+[Access features](/access/access-features)
 
-[Network features](/network/network-features.md)
+[Network features](/network/network-features)
 
-[Physical features](/physical/physical-features.md)
+[Physical features](/physical/physical-features)
