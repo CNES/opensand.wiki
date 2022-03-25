@@ -13,10 +13,12 @@ Link budget calculation and error emulation in OpenSAND is implemented by four d
 - Error Insertion: specifies the action taken when a packet is below the minimal condition.
 - Clear Sky Condition: specifies the clear sky SNR for a given link.
 
-The SNR for each link and for each packet is calculated with the following expression:
+The SNR for each link and for each packet is calculated with the following expression: TODO format maths
+
 $$ SNR_{dB} = clear\_sky\_condition_{dB} - attenuation_{dB} $$
 
 And the total link budget:
+
 $$ SNR_{TOTAL} = \left( SNR_{UP}^{-1} + SNR_{DOWN}^{-1} \right)^{-1} $$ 
 
 The obtained $SNR_{TOTAL}$ value is compared to the minimal condition threshold: if it is below, then the Error Insertion action will be performed on the packet. Else, the packet is considered error free.
