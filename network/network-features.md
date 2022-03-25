@@ -23,16 +23,16 @@ When launching the emulation, OpenSAND will automatically create the virtual int
 
 ## External network
 
-[IP](/physical/external-network/ip)
+[IP](/network/external-network/ip)
 
-[Ethernet](/physical/external-network/ethernet)
+[Ethernet](/network/external-network/ethernet)
 
 ## Advanced routing
 
-[SARP](/physical/advanced-routing/sarp)
+[SARP](/network/advanced-routing/sarp)
 
 ## Optimization
 
-[QoS](/physical/optimization/qos)
+[QoS](/network/optimization/qos)
 
-[ROHC](/physical/optimization/rohc)
+[ROHC](/network/optimization/rohc)
