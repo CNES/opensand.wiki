@@ -8,9 +8,9 @@ This section describes all the system features of OpenSAND
 
 [Satcom topology](/system/satcom-topology/satcom-topology)
 
-[Star topology](/system/satcom-topology/star-topology)
+[Star topology](/system/satcom-topology/star)
 
-[Mesh topology](/system/satcom-topology/mesh-topology)
+[Mesh topology](/system/satcom-topology/mesh)
 
 ## Satcom entities
 
