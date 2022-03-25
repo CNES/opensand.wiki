@@ -15,6 +15,7 @@ By default, each terminal has a maximum Rate Based Dynamic Capacity of 5120 kbit
 The RBDC computation on the terminal side is performed by an algorithm that can be chosen with the `dama_agent_algorithm` parameter, on the `dvb_rcs_tal` section of the terminal configuration. The default algorithm is `Legacy`.
 
 **The algorithm RrmQos has not been exhaustively tested, and it is not guaranteed that it works properly on DVB-RCS2.**
+
 **The parameter `cr_rule_output_fifo_only` which alters the method for calculating the RBDC requests is not implemented.**
 
 ### Probes
