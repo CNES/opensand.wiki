@@ -49,7 +49,7 @@ The On/Off attenuation model is based on a periodic variation of the attenuation
 
 The Triangular Attenuation model is based on a periodic variation of the attenuation having linear transitions between two values. The first half of the time period, the attenuation increases with a specified `slope`. In the second half of the period, the attenuation value decreases with the same `slope`. The attenuation profile is depicted in the following figure:
 
-![Triangle attenuation](/physical/link-characteristics/images/triangle_attenuation.png)
+![Triangle attenuation](/physical/link-characteristics/images/triangular_attenuation.png)
 
 |  Parameter name  |  Description  |  Value type  |  Range of values  |  Default value  |
 | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- |
@@ -96,4 +96,4 @@ Since the Attenuation is a sub-system of the [link budget page](/physical/link-c
 
 The attenuation is implemented as an optional feature of the Physical Layer block. Attenuation will affect the packet SNR only when the feature is activated. Inside each of the two channels of the Physical Layer Block, there is a module of Attenuation Model that emulates and provides information about the state of attenuation of the link.
 
-> :warning: In OpenSAND only BBFrames (`MSG_TYPE_BBFRAME`), DVB Bursts (`MSG_TYPE_DVB_BURST`), Slotted Aloha data and control messages (`MSG_TYPE_SALOHA_DATA` and `MSG_TYPE_SALOHA_CTRL`) and Satellite Access Control (SAC, `MSG_TYPE_SAC`) are affected by attenuation. However, SAC messages do not use MODCOD (`modcod_id=0`), and do not behave as the other messages. An error message may be displayed due to this, saying `cannot find required Es/N0 from FMT definition ID XX`. This remains to be fixed.
+> :warning: **In OpenSAND only BBFrames (`MSG_TYPE_BBFRAME`), DVB Bursts (`MSG_TYPE_DVB_BURST`), Slotted Aloha data and control messages (`MSG_TYPE_SALOHA_DATA` and `MSG_TYPE_SALOHA_CTRL`) and Satellite Access Control (SAC, `MSG_TYPE_SAC`) are affected by attenuation. However, SAC messages do not use MODCOD (`modcod_id=0`), and do not behave as the other messages. An error message may be displayed due to this, saying `cannot find required Es/N0 from FMT definition ID XX`. This remains to be fixed.**
