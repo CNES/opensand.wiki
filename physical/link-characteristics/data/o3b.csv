@@ -1,0 +1,6 @@
+# Format
+# time (expressed in multiples of the value specified by refresh_period) delay (ms))
+0 74.6
+1800 68.0
+3600 74.6
+5400 68.0
