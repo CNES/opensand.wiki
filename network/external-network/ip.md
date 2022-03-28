@@ -2,18 +2,16 @@
 
 [[_TOC_]]
 
-When launching a simulation with IP encapsulation, the routes added will be like the ones shown below. In this example (ST3), `192.168.19.0/24` corresponds to the ST1 LAN network, and `192.168.42.0/24` to the GW0 network. All of the traffic to these networks is routed via the emulated OpenSAND interface `opensand_tun`. IP addresses (either v4 or v6) will also be used by the [[opensand:emulated_satcom_features:network:sarp:index|SARP table]] to route the packets to the correct terminal. TODO link
+In IP configuation, the GW and ST entities receive IP packets from workstations. Workstations are then on different subnetworks and routes have to be set to deliver packets to destination.
 
-The `opensand_tun` created when will have an IP address corresponding to the LAN network of the terminal/gateway:
+## IP network without VLAN
 
-**When working with IPv6 on physical interfaces (i.e. not virtual machines), it may be necessary for a cable to be connected to the Ethernet interface. Otherwise, there may not be an IPv6 address on the interface.**
+![IP network without VLAN](/network/external-network/images/ip_without_vlan.png)
 
-## OpenSAND Software Design
+This configuration allows to deploy OpenSAND with an IP configuration. No VLAN are present in this configuration, and no [QoS](/network/optimization/qos) can be done in this case. Ethernet frames on OpenSAND are default IPv4 frames (Ethertype = 0x0800). Detailled presentation of this configuration is given [[here|/../blob/dev-configurations/opensand-network/opensand_cli/ip/README.md]].
 
-The interface between network packets received on the LAN interface, and the lower blocks of OpenSAND is performed by the Lan Adaptation Block. On start, the block will initialize the virtual interfaces depending on the type of adaptation used (IP or Ethernet).
+## IP network with one default VLAN
 
-During emulation, the Lan Adaptation block will read packets arriving to said interface, and encapsulate them into NetPacket objects. The NetPackets are inserted into bigger containers, named NetBursts, which are sent to the lower block (Encapsulation block). In an analogue way, packets received from the lower block will be de-encapsulated, and sent via the interface. For GWs, that route packets between terminals in transparent mode, the packet forwarding is also performed in this block.
+![IP network with one default VLAN](/network/external-network/images/ip_with_vlan.png)
 
-The Lan Adaptation block uses Lan Adaptation Plugins to handle the encapsulation/de-encapsulation of packets. Two plugins are available in OpenSAND: IP (which handles both IP version 4 and version 6), and Ethernet.
-
-Default routes, on the other hand, are added by the OpenSAND Daemon, which obtains the needed IP addresses using Avahi.
+This configuration allows to deploy OpenSAND with an IP configuration. A default VLAN is present in this configuration, allowing to perform [QoS](/network/optimization/qos) on OpenSAND. Ethernet frames on OpenSAND are VLAN tagged frames (Ethertype = 0x8100, IEEE 802.1Q). Detailled presentation of this configuration is given [[here|/../blob/dev-configurations/opensand-network/opensand_cli/ip_vlan/README.md]].

@@ -1,31 +1,36 @@
 # Network features
 
+[[_TOC_]]
+
 This section describes all the network features of OpenSAND.
 
 ## LAN Interface
 
-Data traffic transmitted in OpenSAND is exchanged between LAN network interfaces on terminals (system:terminal) and gateways (system:gateway). Network packets sent through this interfaces will be encapsulated into OpenSAND emulated satellite PDUs, and transmitted via the emulated satellite link. TODO links
+Data traffic transmitted in OpenSAND is exchanged between LAN network interfaces on [terminals](/system/satcom-entities/st) and [gateways](/system/satcom-entities/gw). Network packets sent through this interfaces will be encapsulated into OpenSAND emulated satellite PDUs, and transmitted via the emulated satellite link.
 
-OpenSAND is capable to support L3 (IP) and Ethernet (L2) connectivity.
-In other words,  it can transmits user IP packets (IPv4 and IPv6) and user Ethernet frames over the emulated link, as well as IP over Ethernet.
+OpenSAND supports Ethernet (L2) connectivity.
+In other words, it can transmits user Ethernet frames over the emulated link. Six configurations are available and are presented in [[these READMEs|/../blob/dev-configurations/opensand-network/opensand_cli/README.md]]. Each one is also quickly explained in the following subsections. They are summarized in the following table.
+
+| Name                                                             | Frame type in LAN networks        | Frame type in OpenSAND network | QoS capable | VLANs in OpenSAND                           |
+| :---------:                                                      | :---------:                       | :---------:                    | :---------: | :---------:                                 |
+| IP network without VLAN                                          | IPv4 (0x0800)                     | IPv4 (0x0800)                  | No          | None                                        |
+| IP network with one default VLAN                                 | IPv4 (0x0800)                     | 802.1Q (0x8100)                | Yes         | 1 default                                   |
+| Ethernet network without VLAN                                    | IPv4 (0x0800)                     | IPv4 (0x0800)                  | No          | None                                        |
+| Ethernet network with one default VLAN                           | IPv4 (0x0800)                     | 802.1Q (0x8100)                | No          | 1 default                                   |
+| Ethernet network with several VLAN, can ping bridge interface    | 802.1Q (0x8100) and IPv4 (0x0800) | 802.1Q (0x8100)                | Yes         | 1 default + several VLANs for tagged frames |
+| Ethernet network with several VLAN, cannot ping bridge interface | 802.1Q (0x8100) and IPv4 (0x0800) | 802.1Q (0x8100)                | Yes         | 1 default + several VLANs for tagged frames |
 
 ## OpenSAND Exploitation
 
-The type of network protocol to transmit via OpenSAND can be configured in the `Configuration` tab in the OpenSAND Manager. At the top left, in the `LAN adaptation` box, the user may choose between several schemes: TODO update
-
-- Ethernet: Ethernet frames are transmitted over the satellite PDUs.
-- IP: IP packets are transmitted over the satellite PDUs.
-- IP+Ethernet: IP packets over Ethernet frames are transmitted over the satellite PDUs.
-
-When launching the emulation, OpenSAND will automatically create the virtual interface (`opensand_tun` for IP encapsulation, and `opensand_tap` and `opensand_br` for Ethernet encapsulation), as well as the corresponding routes.
-
-[[_TOC_]]
+Makefiles are available for each configuration to create the virtual interface (`opensand_tun` for IP encapsulation, and `opensand_tap` and `opensand_br` for Ethernet encapsulation), as well as the corresponding routes.
 
 ## External network
 
-[IP](/network/external-network/ip)
+This section presents the six different configurations to use OpenSAND. Two of them use IP packets in input, and four of them Ethernet frames.
 
-[Ethernet](/network/external-network/ethernet)
+[IP](/network/external-network/ip): usecase for incoming IP packets.
+
+[Ethernet](/network/external-network/ethernet): usecase for incoming Ethernet frames.
 
 ## Advanced routing
 
