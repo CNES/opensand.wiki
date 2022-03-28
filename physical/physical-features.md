@@ -6,11 +6,13 @@ This section describes all the physical features of OpenSAND
 
 ## Link characteristics
 
-[Attenuation](/physical/link-characteristics/attenuation)
+This section describes how the delay and attenuation are used in OpenSAND. This section computes if packets have to be dropped depending on their SNR.
 
-[Delay](/physical/link-characteristics/delay)
+[Delay](/physical/link-characteristics/delay): this page describes how the delay can be configured in OpenSAND, and describes all the available models.
 
-[Link budget](/physical/link-characteristics/link-budget)
+[Attenuation](/physical/link-characteristics/attenuation): this page describes how the attenuation can be configured in OpenSAND, and describes all the available models.
+
+[Link budget](/physical/link-characteristics/link-budget): this pages describes how the SNR is computed, and how to determine if a packet is corrupted and cannot be decoded because of transmission errors.
 
 ## Radio Ressources
 
