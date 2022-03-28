@@ -4,7 +4,7 @@
 
 In OpenSAND, propagation delay is emulated on STs and GWs: packets arriving (upward) or departing (downward) from a ST or GW are forced to wait a certain amount of time before continuing. Each waiting time is equal to the equivalent propagation delay between the component (ST or GW) and the satellite. Thus, a data packet going from a ST to a GW will wait before exiting the ST (delay ST-SAT), and upon arrival to the GW (delay SAT-GW). By default, OpenSAND uses a constant satellite delay, emulating the propagation delay of a GEO satellite link. However, the delay can be modified, and even, a variable delay model can be used. 
 
-For more information about the delay on Satcom systems, please refer to the [Satcom system overview](/system/home).
+For more information about the delay on Satcom systems, please refer to the [Satcom system overview](/home).
 
 **Examples for Iridium and O3B**
 
