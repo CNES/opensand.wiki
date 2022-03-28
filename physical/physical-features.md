@@ -26,10 +26,12 @@ This section describes how to configure a link.
 
 ## Fade Mitigation Techniques
 
-[Modulation and coding](/physical/fade-mitigation-techniques/modulation-and-coding)
+This section describes how OpenSAND implements different Modulation and Coding schemes in order to adapt performances to different link conditions. 
 
-[ACM](/physical/fade-mitigation-techniques/acm)
+[Modulation and coding](/physical/fade-mitigation-techniques/modulation-and-coding): this page gives an overview of how OpenSAND works and introduces the available techniques.
 
-[VCM](/physical/fade-mitigation-techniques/vcm)
+[ACM](/physical/fade-mitigation-techniques/acm): Adaptive Coding and Modulation
 
-[CCM](/physical/fade-mitigation-techniques/ccm)
+[VCM](/physical/fade-mitigation-techniques/vcm): Variable Coding and Modulation
+
+[CCM](/physical/fade-mitigation-techniques/ccm): Constant Coding and Modulation
