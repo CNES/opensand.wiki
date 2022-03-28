@@ -9,7 +9,11 @@ This section describes all the network features of OpenSAND.
 Data traffic transmitted in OpenSAND is exchanged between LAN network interfaces on [terminals](/system/satcom-entities/st) and [gateways](/system/satcom-entities/gw). Network packets sent through this interfaces will be encapsulated into OpenSAND emulated satellite PDUs, and transmitted via the emulated satellite link.
 
 OpenSAND supports Ethernet (L2) connectivity.
-In other words, it can transmits user Ethernet frames over the emulated link. Six configurations are available and are presented in [[these READMEs|/../blob/dev-configurations/opensand-network/opensand_cli/README.md]]. Each one is also quickly explained in the following subsections. They are summarized in the following table.
+In other words, it can transmits user Ethernet frames over the emulated link. Six configurations are available and are presented here:
+
+[[Presentation of configurations|/../blob/master/opensand-network/opensand_cli/README.md]]
+
+Each one is also quickly explained in the following subsections. They are summarized in the following table.
 
 | Name                                                             | Frame type in LAN networks        | Frame type in OpenSAND network | QoS capable | VLANs in OpenSAND                           |
 | :---------:                                                      | :---------:                       | :---------:                    | :---------: | :---------:                                 |
