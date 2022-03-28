@@ -1,4 +1,4 @@
-# OpenSAND
+# OpenSAND wiki
 
 This Wiki describes the OpenSAND emulated satcom features.
 
