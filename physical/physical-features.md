@@ -16,11 +16,13 @@ This section describes how the delay and attenuation are used in OpenSAND. This 
 
 ## Radio Ressources
 
-[Carriers and categories](/physical/radio-ressources/carriers-and-categories)
+This section describes how to configure a link.
 
-[Spots](/physical/radio-ressources/spots)
+[Carriers and categories](/physical/radio-ressources/carriers-and-categories): this page describes how carriers are used in OpenSAND.
 
-[Link capacity](/physical/radio-ressources/link-capacity)
+[Spots](/physical/radio-ressources/spots): this page describes how spots are used in OpenSAND.
+
+[Link capacity](/physical/radio-ressources/link-capacity): this page describes how the link capacity is computed in OpenSAND.
 
 ## Fade Mitigation Techniques
 
