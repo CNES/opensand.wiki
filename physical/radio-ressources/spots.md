@@ -6,7 +6,7 @@ OpenSAND is capable of emulating multiple spots, each representing a different b
 
 Each spot has its own dedicated [carriers](/physical/radio-ressources/carriers-and-categories), so STs associated to different spots never share the same bandwidth.
 
-![Schema spots](/physical/radio-ressources/images/schema-spots.png)
+![Schema spots](/physical/radio-ressources/images/schema_spots.png)
 
 ## OpenSAND Exploitation
 
