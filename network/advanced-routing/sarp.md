@@ -2,15 +2,15 @@
 
 [[_TOC_]]
 
+> :warning: **TODO: This page needs to be updated**.
+
 In OpenSAND, encapsulation protocols used to transport data over the emulated satellite link use terminal IDs to identify the source and destination. However, for some purposes (e.g. routing), these IDs need to be translated into network addresses. The protocol Satellite Address Resolution Protocol (SARP) is used to that end.
 
 In particular, in OpenSAND the SARP allows to link terminal IDs to IPv4, IPv6 and MAC (Ethernet) addresses.
 
-**OpenSAND SARP table is not standard, nor inspired from the DVB standards**.
+> :warning: **OpenSAND SARP table is not standard, nor inspired from the DVB standards**.
 
 ## OpenSAND Exploitation
-
-{{ :opensand:emulated_satcom_features:network:lan_interface:sarp_ipv4.png?direct&250|SARP tables configuration}}
 
 The SARP uses serveral SARP tables (one for each protocol), to link the terminal ID to network addresses. These tables are automatically generated, with information gathered using zeroconf (Avahi): when a new terminal is detected, its addresses are added to the table. However, they can be also manually configured in the OpenSAND Manager.
 
