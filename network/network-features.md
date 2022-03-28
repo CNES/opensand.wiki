@@ -38,7 +38,7 @@ This section presents the six different configurations to use OpenSAND. Two of t
 
 ## Advanced routing
 
-[SARP](/network/advanced-routing/sarp)
+[SARP](/network/advanced-routing/sarp): this page explains the Satellite Address Resolution Protocol (SARP) mechanisms. 
 
 ## Optimization
 
