@@ -2,6 +2,8 @@
 
 [[_TOC_]]
 
+> :warning: **TODO: This page needs to be updated**.
+
 The Satellite (SAT) is one of the three entities that form part of the core of OpenSAND. It emulates the satellite in a satellite communications system, and it can be either [transparent](/system/satcom-topology/star-topology) or [regenerative](/system/satcom-topology/mesh-topology) (with on-board processing). It provides the following functionalities:
 
 - Forwarding of BBFrames and DVB-RCS2 bursts via the emulated satellite link.

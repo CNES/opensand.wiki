@@ -2,6 +2,8 @@
 
 [[_TOC_]]
 
+> :warning: **TODO: This page needs to be updated**.
+
 The Gateway (GW) is one of the three entities that form part of the core of OpenSAND. It not only emulates a satellite gateway, but also other entities, such as a NCC (Network Control Center). It provides the following functionalities:
 
 - Transmission/reception of network packets via the emulated satellite link.

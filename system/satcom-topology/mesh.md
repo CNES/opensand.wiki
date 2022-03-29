@@ -4,6 +4,8 @@
 
 OpenSAND allows the user to choose a mesh architecture, where terminals can communicate with each other without the need of passing through the gateway. The picture below shows an example of such topology.
 
+![Mesh topology](/system/satcom-topology/images/topology_mesh.png)
+
 This type of architecture uses a regenerative satellite that serves both as a relay and switch between the gateway and the terminals: on return channels, messages from the STs are sent to the satellite to be relayed to the proper gateway; on forward channels, messages from the GWs are sent to the satellite to be relayed to the proper terminals. For messages going from one terminal to another, the satellite also performs the necessary switching: the satellite will desencapsulate the arriving packets, check the destination, and redirect the packet to the destination.
 
 This means that a packet going from, for example, ST2 to ST1, will avoid the delay of passing though the gateway, and will be switched at the satellite (step 1 in the picture). This whole exchange amounts to only one RTT, which is around 0.5s in GEO links.
@@ -26,7 +28,9 @@ One main consequence of the use of this topology (and of a regenerative satellit
 
 Since packets are routed on the satellite, packets must be encapsulated/desencapsulated on-board.
 
+![Star blocks](/system/satcom-topology/images/blocks_regenerative.png)
+
 Other features affected by the type of topology include the routing (which is performed on the satellite), the transmission of attenuation measurements, and the type of standard used on forward and return links. The impact (design-wise) of the two different topologies is detailed on each of these features page.
 
 
-**Regenerative satellite mode (mesh topology) has not been exhaustively tested with DVB-RCS2, and its correct functioning is not guaranteed.**
+> :warning: **Regenerative satellite mode (mesh topology) has not been exhaustively tested with DVB-RCS2, and its correct functioning is not guaranteed.**

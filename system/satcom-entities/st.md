@@ -2,6 +2,8 @@
 
 [[_TOC_]]
 
+> :warning: **TODO: This page needs to be updated**.
+
 The Satellite Terminal (ST) is one of the three entities that form part of the core of OpenSAND, and it emulates an user satellite terminal, hence its name. It provides the following functionalities:
 
 - Transmission/reception of network packets via the emulated satellite link.
