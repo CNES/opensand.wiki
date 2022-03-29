@@ -25,6 +25,8 @@ A satellite communication system is composed of a satellite network on the opera
 
 The satellite operator part is composed of a backbone network between satellite gateways (GWs) to interconnect them to external networks. It is also composed of several control entities (e.g. NCC, NMC), in charge of resource management, satellite control, and access control.
 
+![Simple system architecture](/images/system_architecture_simple.png)
+
 ### DVB-S2/RCS2 context
 
 Satellite communications have been dominated (and still are) by broadcast TV, and this has influenced the actors. DVB-S2, a protocol originally conceived to broadcast TV over satellite, has become a de facto standard for forward links in SATCOM data links. In order to provide a return link data channel, DVB-RCS2 was defined.
