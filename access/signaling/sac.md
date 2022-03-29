@@ -9,17 +9,17 @@ SAC messages are sent periodically (in the Out of Band Request, OBR, slot of eac
 - The ST sends the SAC message towards the SAT using a dedicated carrier for control messages.
 - The SAT broadcasts the SAC message on a dedicated control carrier to the corresponding GW/Spot.
 
-When sending a SAT, the ST includes the capacities to be requested to the gateway, calculated by the Dama Agent entity in the satellite terminal. The capacity request types can be either RBDC, VBDC or AVBDC. TODO links
+When sending a SAT, the ST includes the capacities to be requested to the gateway, calculated by the Dama Agent entity in the satellite terminal. The capacity request types can be either [RBDC](/access/radio-ressource-management/rbdc) or [VBDC](/access/radio-ressource-management/vbdc).
 
-SAC messages are used also to communicate the gateway the C/N measured on the forward link, needed to implement an Adaptive Coding and Modulation (ACM) scheme. TODO link
+SAC messages are used also to communicate the gateway the C/N measured on the forward link, needed to implement an [Adaptive Coding and Modulation (ACM)](/physical/fade-mitigation-techniques/acm) scheme.
 
-**In OpenSAND SAC messages are not affected by attenuation, so they are never lost. They carry, however, C/N information that is used by the ACM loop.** TODO this is wrong ?
+> :warning: **In OpenSAND SAC messages are not affected by attenuation, so they are never lost. They carry, however, C/N information that is used by the ACM loop.**
 
 ## OpenSAND Exploitation
 
-The user is capable of specifying the periodicity at which capacity requests (and SACs) are sent. This periodicity is specified by the `sync_period` parameter, in the `GLOBAL.common` section in the `Advanced configurations` window. The default value is 1000 ms.
+The user is capable of specifying the periodicity at which capacity requests (and SACs) are sent. The default value is 1000 ms.
 
-**The `sync_period` is not strictly the time between SACs. This value, expressed in milliseconds, is divided by the length of a DVB burst, also expressed in milliseconds, and the result rounded, in order to obtain the periodicity in number of frames.**
+> :warning: **The `sync_period` is not strictly the time between SACs. This value, expressed in milliseconds, is divided by the length of a DVB burst, also expressed in milliseconds, and the result rounded, in order to obtain the periodicity in number of frames.**
 
 No probes exist associated to signaling messages, although some logs are emitted when a certain type of signaling message has been received/emitted. 
 

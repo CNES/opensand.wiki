@@ -4,7 +4,7 @@
 
 Rate Based Dynamic Capacity (RBDC) is one of the types of allocation available in OpenSAND (consult the [DAMA](/access/multiple-access/dama) page for more information).
 
-RBDC is a dynamically requested by the terminal to the gateway. The terminal requests the required capacity (calculated differently depending on the algorithm used) and emits a capacity request (using [[opensand:emulated_satcom_features:access:sac:index|SAC]] messages) to the NCC for every super frame. The requests are not cumulative, and only the last request is considered by the NCC. The NCC processes the capacity request and allocates the capacity depending on the available resources (the allocated capacity may be smaller than the requested); the RBDC capacity is not guaranteed.
+RBDC is a dynamically requested by the terminal to the gateway. The terminal requests the required capacity (calculated differently depending on the algorithm used) and emits a capacity request (using [SAC](/access/signaling/sac) messages) to the NCC for every super frame. The requests are not cumulative, and only the last request is considered by the NCC. The NCC processes the capacity request and allocates the capacity depending on the available resources (the allocated capacity may be smaller than the requested); the RBDC capacity is not guaranteed.
 
 ## OpenSAND exploitation
 

@@ -2,7 +2,9 @@
 
 [[_TOC_]]
 
-As described in the physical:carriers:index page, OpenSAND groups several carriers in categories. TODO link
+> :warning: **TODO: This page needs to be updated**.
+
+As described in the [carriers page](/physical/radio-ressources/carriers-and-categories), OpenSAND groups several carriers in categories.
 
 Each terminal is assigned to one of these categories, and is allowed to use only its carriers.
 
@@ -32,7 +34,7 @@ Every carrier has a specific access type among [DAMA](/access/multiple-access/da
 
 The available access types are automatically updated in function of the global configuraiton.
 
-For more information about the terminal assignment to a specific category, please consult the physical:carriers:index page. TODO link
+For more information about the terminal assignment to a specific category, please consult the [carriers page](/physical/radio-ressources/carriers-and-categories).
 
 ### QoS FIFO access type
 

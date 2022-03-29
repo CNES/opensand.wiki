@@ -4,8 +4,6 @@
 
 OpenSAND implements a protocol based on the DVB-RCS2 standard for the return link.
 
-TODO star topology etc. ?
-
 This protocol fragments and encapsulates network packets into DVB bursts which are sent through dedicated carriers, which are then rebuilt into network packets at their reception.
 
 The DVB bursts scheduling is based on a Strict Priority algorithm. Priorities are assigned to each QoS FIFOs.
@@ -20,9 +18,9 @@ The DVB-RCS2 protocol provides the following features.
 
 ### Encapsulation
 
-The encapsulation protocol used for DVB-RCS2 is RLE.
+The encapsulation protocol used for DVB-RCS2 is [RLE](/access/encapsulation/rle).
 
-For more information about encapsulation, please consult the encapsulation page. TODO link
+For more information about encapsulation, please consult the [encapsulation page](/access/encapsulation/encapsulation).
 
 ### DVB burst Scheduling
 
@@ -30,11 +28,11 @@ Every terminal has a specific DVB-RCS2 scheduler.
 Its Strict Priority algorithm associates a priority to each QoS FIFOs.
 Thus, the packets with the highest priority are sent on the first place, continuing by the following lower priority, etc.
 
-For more information, please consult the QoS page. TODO link
+For more information, please consult the [QoS page](/network/optimization/qos).
 
 #### Probes
 
-The probes related to the DVB-RCS2 scheduling available on OpenSAND are detailed below (other probes are detailed on their specific feature pages, for example  [[opensand:emulated_satcom_features:access:dama:index#probes|DAMA]], [[opensand:emulated_satcom_features:physical:modcod:index#probes|MODCOD]], etc.):
+The probes related to the DVB-RCS2 scheduling available on OpenSAND are detailed below (other probes are detailed on their specific feature pages, for example [DAMA](/access/multiple-access/dama), [MODCOD](/physical/fade-mitigation-techniques/modulation-and-coding), etc.):
 
 - **SOF interval**: Available on terminals under the `Perf` section, it shows the time (in milliseconds) passed between two Start of Frame. 
 - **Queue size** probes: Available on the terminals. They display the size of the FIFO queues at each scheduling loop. One probe exists for each queue (`AF`, `BE`, `EF`, `NM`, `SIG`). The size is displayed in `kbits` and in number of packets (packets used in the Encapsulation layer, e.g. `RLE`) inside the `packets` section.
@@ -48,15 +46,15 @@ The probes related to the DVB-RCS2 scheduling available on OpenSAND are detailed
 
 ### Multiple access and MODCOD
 
-Depending on the used multiple access method (DAMA or SCPC), different MODCODs can be enabled. TODO links
+Depending on the used multiple access method ([DAMA](/access/multiple-access/dama) or [SCPC](/access/multiple-access/scpc)), different MODCODs can be enabled.
 
-This list of enabled MODCODs is defined for each return link carrier on a star topology (or downlink carrier on a mesh topology).
+This list of enabled MODCODs is defined for each return link carrier on a [star topology](/system/satcom-topology/star) (or downlink carrier on a [mesh topology](/system/satcom-topology/mesh)).
 
 In case the multiple access SCPC is selected, the protocol used is DVB-S2 and the available MODCODs are its own.
 
 The list of all DVB-RCS2 MODCODs is defined on a unique file.
 
-For more information about MODCOD, please consult the MODCOD page. TODO link
+For more information about MODCOD, please consult the [MODCOD page](/physical/fade-mitigation-techniques/modulation-and-coding).
 
 ## OpenSAND Design
 

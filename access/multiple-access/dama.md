@@ -25,7 +25,7 @@ DAMA is used for a type of traffic on the return link if its associated FIFO (on
 - `DAMA_VBDC`: VBDC is enabled for this type of traffic.
 - `DAMA_CRA`: no RBDC nor VBDC is enabled for this type of traffic.
 
-Also, for the terminal to be able to transmit data using DAMA, there must be at least one carrier on the return link dedicated for this access type (consult the physical:carriers:index page for more information). TODO link
+Also, for the terminal to be able to transmit data using DAMA, there must be at least one carrier on the return link dedicated for this access type (consult the [carriers page](/physical/radio-ressources/carriers-and-categories) for more information).
 
 The available capacity for each type of allocation can be configured in the `dvb_rcs_tal` section of the terminal configuration on the `Advanced Configuration` window (some parameters are located in the `dvb_ncc` section of the gateway configuration):
 
