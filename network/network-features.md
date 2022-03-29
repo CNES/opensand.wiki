@@ -42,6 +42,6 @@ This section presents the six different configurations to use OpenSAND. Two of t
 
 ## Optimization
 
-[QoS](/network/optimization/qos)
+[QoS](/network/optimization/qos): this page explains how to perform Quality of Service in OpenSAND.
 
-[ROHC](/network/optimization/rohc)
+[ROHC](/network/optimization/rohc): this page presents the Robust Header Compression module in OpenSAND.

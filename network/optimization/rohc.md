@@ -2,4 +2,6 @@
 
 [[_TOC_]]
 
-TODO
+> :warning: **TODO: This page needs to be updated**.
+
+OpenSAND can use a [802.1Q](https://en.wikipedia.org/wiki/Robust_Header_Compression) module to compress the headers of packets and improve goodput.
