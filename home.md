@@ -9,13 +9,13 @@ This Wiki describes the OpenSAND emulated satcom features.
 ## Main features of OpenSAND
 
 
-[System features](/system/system-features)
+[System features](system/system-features)
 
-[Access features](/access/access-features)
+[Access features](access/access-features)
 
-[Network features](/network/network-features)
+[Network features](network/network-features)
 
-[Physical features](/physical/physical-features)
+[Physical features](physical/physical-features)
 
 ## Satcom System Overview
 
@@ -27,7 +27,7 @@ A satellite communication system is composed of a satellite network on the opera
 
 The satellite operator part is composed of a backbone network between satellite gateways (GWs) to interconnect them to external networks. It is also composed of several control entities (e.g. NCC, NMC), in charge of resource management, satellite control, and access control.
 
-![Simple system architecture](/images/system_architecture_simple.png)
+![Simple system architecture](images/system_architecture_simple.png)
 
 ### DVB-S2/RCS2 context
 
