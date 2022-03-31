@@ -4,18 +4,20 @@ This Wiki describes the OpenSAND emulated satcom features.
 
 [[_TOC_]]
 
+<\!--ts-->
+
 > :warning: **TODO: This page needs to be updated**.
 
 ## Main features of OpenSAND
 
 
-[System features](system/system-features)
+[System features](system-features)
 
-[Access features](access/access-features)
+[Access features](access-features)
 
-[Network features](network/network-features)
+[Network features](network-features)
 
-[Physical features](physical/physical-features)
+[Physical features](physical-features)
 
 ## Satcom System Overview
 
