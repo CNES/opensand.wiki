@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-This page provides examples on how to use the [satellite delay](/physical/link-characteristics/delay) feature in OpenSAND to emulate the delay in satellite constellations. Currently, templates are provided for [O3B](https://en.wikipedia.org/wiki/O3b_(satellite)) and [Iridium](https://en.wikipedia.org/wiki/Iridium_satellite_constellation).
+This page provides examples on how to use the [satellite delay](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/delay) feature in OpenSAND to emulate the delay in satellite constellations. Currently, templates are provided for [O3B](https://gitlab.cnes.fr/opensand/opensand/-/wikishttps://en.wikipedia.org/wiki/O3b_(satellite)) and [Iridium](https://gitlab.cnes.fr/opensand/opensand/-/wikishttps://en.wikipedia.org/wiki/Iridium_satellite_constellation).
 
 The main idea is to provide a one-way-delay per terminal file delay and set a negligible delay on the gateway. 
 
@@ -21,7 +21,7 @@ The one-way-delay has been simulated with NS-2 by Amal Boubaker. A CBR source ge
 
 <a href="/physical/link-characteristics/data/iridium-short.csv" download="iridium-short.csv">Download iridium short delay evolution</a>
 
-![Iridium short](/physical/link-characteristics/images/iridium-short.png)
+![Iridium short](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/images/iridium-short.png)
 
 ### Example of satellite terminal delay variation for O3B
 
@@ -29,4 +29,4 @@ The one-way-delay has been simulated with NS-2 and shown in 'Revisiting elliptic
 
 <a href="/physical/link-characteristics/data/o3b.csv" download="o3b.csv">Download O3B delay evolution</a>
 
-![O3B](/physical/link-characteristics/images/o3b.png)
+![O3B](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/images/o3b.png)

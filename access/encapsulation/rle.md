@@ -11,7 +11,7 @@ In OpenSAND it is possible to use the RLE encapsulation in the following links:
 
 ## OpenSAND exploitation
 
-RLE can be used when the conditions already described are met. It can be chosen from the `Configuration` tab in the OpenSAND Manager for the desired link (more information on the (more information on the [encapsulation](/access/encapsulation/encapsulation) page).
+RLE can be used when the conditions already described are met. It can be chosen from the `Configuration` tab in the OpenSAND Manager for the desired link (more information on the (more information on the [encapsulation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/encapsulation) page).
 
 Additional configurations specific to this protocol can be found in the `Advanced configuration` window, in the `Plugin` box (lower-left) of the `GLOBAL` section (see image). One parameter is available for configuration:
 
@@ -23,4 +23,4 @@ RLE encapsulation in OpenSAND is implemented by the `libopensand-rle-encap-plugi
 
 RLE encapsulation is implemented in OpenSAND as an external plugin, which is distributed in the packages `libopensand-rle-encap-plugin` and `libopensand-rle-encap-plugin-manager`. This plugin does not implement the RLE encapsulation itself, but provides an interface between OpenSAND and the `librle` library, which is in charge of encapsulation/desencapsulation. 
 
-For more information about the Encapsulation design in OpenSAND, refer to the (more information on the [encapsulation](/access/encapsulation/encapsulation) page.
+For more information about the Encapsulation design in OpenSAND, refer to the (more information on the [encapsulation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/encapsulation) page.

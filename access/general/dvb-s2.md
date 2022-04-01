@@ -18,10 +18,10 @@ The DVB-S2 protocol provides the following features.
 
 ### Encapsulation
 
-In case DVB-RCS2 is the protocol used on the return link on a star topology (or downlink on a mesh topology), the encapsulation protocol used on DVB-S2 is [GSE](/access/encapsulation/gse).
+In case DVB-RCS2 is the protocol used on the return link on a star topology (or downlink on a mesh topology), the encapsulation protocol used on DVB-S2 is [GSE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/gse).
 Otherwise, the possible encapsulation protocols are either GSE or ULE with MPEG2-TS.
 
-For more information about encapsulation, please consult the [encapsulation page](/access/encapsulation/encapsulation).
+For more information about encapsulation, please consult the [encapsulation page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/encapsulation).
 
 ### BBFrame Scheduling
 
@@ -29,7 +29,7 @@ Every spot of each gateway has a specific DVB-S2 scheduler.
 Its Strict Priority algorithm associates a priority on each QoS FIFOs.
 Thus, the packets with the highest priority are sent on the first place, continuing with the next lower priority, etc.
 
-For more information, please consult the [QoS page](/network/optimization/qos).
+For more information, please consult the [QoS page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/optimization/qos).
 
 #### Probes
 
@@ -48,13 +48,13 @@ The probes related to the DVB-S2 scheduling available on OpenSAND are detailed b
 
 ### Fade Mitigation Techniques and MODCOD
 
-Depending on the applied fade mitigation technique ([ACM](/physical/fade-mitigation-techniques/acm), [VCM](/physical/fade-mitigation-techniques/vcm) or [CCM](/physical/fade-mitigation-techniques/ccm)), different MODCODs can be enabled.
+Depending on the applied fade mitigation technique ([ACM](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/acm), [VCM](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/vcm) or [CCM](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/ccm)), different MODCODs can be enabled.
 
-This list of enabled MODCODs is defined for each forward link carrier on a [star topology](/system/satcom-topology/star) (or uplink carrier on a [mesh topology](/system/satcom-topology/mesh)).
+This list of enabled MODCODs is defined for each forward link carrier on a [star topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/star) (or uplink carrier on a [mesh topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/mesh)).
 
 The list of all DVB-S2 MODCODs is defined on a unique file.
 
-For more information about MODCOD, please consult the [MODCOD page](/physical/fade-mitigation-techniques/modulation-and-coding).
+For more information about MODCOD, please consult the [MODCOD page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/modulation-and-coding).
 
 ## OpenSAND Software Design
 

@@ -6,44 +6,44 @@ This section describes all the access features of OpenSAND
 
 ## General
 
-[DVB-S2](/access/general/dvb-s2)
+[DVB-S2](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/general/dvb-s2)
 
-[DVB-RCS2](/access/general/dvb-rcs2)
+[DVB-RCS2](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/general/dvb-rcs2)
 
 ## Mutiple access
 
-[Multiple Access](/access/multiple-access/multiple-access)
+[Multiple Access](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/multiple-access)
 
-[DAMA](/access/multiple-access/dama)
+[DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama)
 
-[Slotted Aloha and CRDSA](/access/multiple-access/slotted-aloha-crdsa)
+[Slotted Aloha and CRDSA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/slotted-aloha-crdsa)
 
-[SCPC](/access/multiple-access/scpc)
+[SCPC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/scpc)
 
 ## Signaling
 
-[Signaling](/access/signaling/signaling)
+[Signaling](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/signaling)
 
-[SAC](/access/signaling/sac)
+[SAC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/sac)
 
-[TTP](/access/signaling/ttp)
+[TTP](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/ttp)
 
-[Logon](/access/signaling/logon)
+[Logon](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/logon)
 
 ## Encapsulation
 
-[Encapsulation](/access/encapsulation/encapsulation)
+[Encapsulation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/encapsulation)
 
-[GSE](/access/encapsulation/gse)
+[GSE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/gse)
 
-[RLE](/access/encapsulation/rle)
+[RLE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/rle)
 
 ## Radio Ressource Management
 
-[CRA](/access/radio-ressource-management/cra)
+[CRA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/cra)
 
-[RBDC](/access/radio-ressource-management/rbdc)
+[RBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/rbdc)
 
-[VBDC](/access/radio-ressource-management/vbdc)
+[VBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/vbdc)
 
-[FCA](/access/radio-ressource-management/fca)
+[FCA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/fca)

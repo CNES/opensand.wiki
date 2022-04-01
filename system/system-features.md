@@ -6,18 +6,18 @@ This section describes all the system features of OpenSAND
 
 ## Satcom topology
 
-[Satcom topology](/system/satcom-topology/satcom-topology)
+[Satcom topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/satcom-topology)
 
-[Star topology](/system/satcom-topology/star)
+[Star topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/star)
 
-[Mesh topology](/system/satcom-topology/mesh)
+[Mesh topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/mesh)
 
 ## Satcom entities
 
-[Satcom entities](/system/satcom-entities/satcom-entities)
+[Satcom entities](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/satcom-entities)
 
-[Gateway](/system/satcom-entities/gw)
+[Gateway](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/gw)
 
-[Satellite](/system/satcom-entities/sat)
+[Satellite](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/sat)
 
-[Terminal](/system/satcom-entities/st)
+[Terminal](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/st)

@@ -2,15 +2,15 @@
 
 [[_TOC_]]
 
-Volume Based Dynamic Capacity (VBDC) is one of the types of allocation available in OpenSAND (consult the [DAMA](/access/multiple-access/dama) page for more information).
+Volume Based Dynamic Capacity (VBDC) is one of the types of allocation available in OpenSAND (consult the [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) page for more information).
 
-VBDC is a dynamically requested by the terminal to the gateway. The terminal requests the required volume capacity (number of slots/bits needed) and emits a capacity request (using [SAC](/access/signaling/sac) messages) to the NCC. The VBDC volume requests accumulate until the NCC allocates the requested  number of slots. 
+VBDC is a dynamically requested by the terminal to the gateway. The terminal requests the required volume capacity (number of slots/bits needed) and emits a capacity request (using [SAC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/sac) messages) to the NCC. The VBDC volume requests accumulate until the NCC allocates the requested  number of slots. 
 
 The NCC processes the capacity request and allocates the capacity depending on the available resources (the allocated capacity may be smaller than the requested); the VBDC capacity is not guaranteed.
 
 ## OpenSAND exploitation
 
-If a terminal is used configured to use DAMA (refer to the [DAMA](/access/multiple-access/dama) page for more information), then it will use VBDC (up to the volume specified by `max_vbdc` in kbits) for the layer 2 FIFOs configured with access type `DAMA_VBDC`. The value of `max_vbdc` can be configured in the `dvb_rcs_tal` section of the terminal configuration, on the `Advanced Configurations` window.
+If a terminal is used configured to use DAMA (refer to the [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) page for more information), then it will use VBDC (up to the volume specified by `max_vbdc` in kbits) for the layer 2 FIFOs configured with access type `DAMA_VBDC`. The value of `max_vbdc` can be configured in the `dvb_rcs_tal` section of the terminal configuration, on the `Advanced Configurations` window.
 
 By default, each terminal has a maximum Volume Based Dynamic Capacity of 55 kbits.
 

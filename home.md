@@ -2,29 +2,19 @@
 
 This Wiki describes the OpenSAND emulated satcom features.
 
-**Table of content**
-
-- [OpenSAND wiki](#opensand-wiki)
-    - [Main features of OpenSAND](#main-features-of-opensand)
-    - [Satcom System Overview](#satcom-system-overview)
-        - [System](#system)
-        - [DVB-S2/RCS2 context](#dvb-s2-rcs2-context)
-        - [Medium characteristics and adaptation](#medium-characteristics-and-adaptation)
-        - [Resources management](#resources-management)
-        - [Data plane](#data-plane)
+[[_TOC_]]
 
 > :warning: **TODO: This page needs to be updated**.
 
 ## Main features of OpenSAND
 
+[System features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system-features)
 
-[System features](system-features)
+[Access features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access-features)
 
-[Access features](access-features)
+[Network features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network-features)
 
-[Network features](network-features)
-
-[Physical features](physical-features)
+[Physical features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical-features)
 
 ## Satcom System Overview
 
@@ -36,7 +26,7 @@ A satellite communication system is composed of a satellite network on the opera
 
 The satellite operator part is composed of a backbone network between satellite gateways (GWs) to interconnect them to external networks. It is also composed of several control entities (e.g. NCC, NMC), in charge of resource management, satellite control, and access control.
 
-![Simple system architecture](images/system_architecture_simple.png)
+![Simple system architecture](https://gitlab.cnes.fr/opensand/opensand/-/wikis/images/system_architecture_simple.png)
 
 ### DVB-S2/RCS2 context
 

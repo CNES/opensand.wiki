@@ -4,11 +4,11 @@
 
 OpenSAND emulates signal attenuation in order to render the emulation more realistic. It combines all types of loss present in a satellite link (e.g path loss, antenna loss, etc.) into a single value, called henceforth **attenuation**.
 
-The attenuation is emulated for each packet on both up and downlinks, and affects the C/N value of the packet. This value will be compared against the minimum values to decode the packet with Quasi-Error Free (QEF) assumption on reception to emulate losses (refer to the [link budget page](/physical/link-characteristics/link-budget) for more information).
+The attenuation is emulated for each packet on both up and downlinks, and affects the C/N value of the packet. This value will be compared against the minimum values to decode the packet with Quasi-Error Free (QEF) assumption on reception to emulate losses (refer to the [link budget page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/link-budget) for more information).
 
 **Examples for Signal Attenuation**
 
-This wiki provides [here](/physical/link-characteristics/attenuation_example) examples how to exploit the signal attenuation feature for various systems.
+This wiki provides [here](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/attenuation_example) examples how to exploit the signal attenuation feature for various systems.
 
 ## OpenSAND Exploitation
 
@@ -36,7 +36,7 @@ The Ideal attenuation is the most basic model: it applies a constant attenuation
 
 The On/Off attenuation model is based on a periodic variation of the attenuation alternating between two values: zero, and a configurable value. The attenuation profile is depicted in the following figure:
 
-![On/Off attenuation](/physical/link-characteristics/images/on_off_attenuation.png)
+![On/Off attenuation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/images/on_off_attenuation.png)
 
 |  Parameter name  |  Description  | Value type  |  Range of values  |  Default value  |
 | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- |
@@ -49,7 +49,7 @@ The On/Off attenuation model is based on a periodic variation of the attenuation
 
 The Triangular Attenuation model is based on a periodic variation of the attenuation having linear transitions between two values. The first half of the time period, the attenuation increases with a specified `slope`. In the second half of the period, the attenuation value decreases with the same `slope`. The attenuation profile is depicted in the following figure:
 
-![Triangle attenuation](/physical/link-characteristics/images/triangular_attenuation.png)
+![Triangle attenuation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/images/triangular_attenuation.png)
 
 |  Parameter name  |  Description  |  Value type  |  Range of values  |  Default value  |
 | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- |
@@ -90,7 +90,7 @@ The probes available for each GW and ST are the following. They can be found und
 
 ### Validation
 
-Since the Attenuation is a sub-system of the [link budget page](/physical/link-characteristics/link-budget) emulated feature, refer to its page about the validation of this functionality. 
+Since the Attenuation is a sub-system of the [link budget page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/link-budget) emulated feature, refer to its page about the validation of this functionality. 
 
 ## OpenSAND Software Design
 

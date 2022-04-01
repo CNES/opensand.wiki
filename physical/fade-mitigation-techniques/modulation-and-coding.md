@@ -4,31 +4,31 @@
 
 OpenSAND implements different Modulation and Coding schemes, just like DVB-S2/RCS2, in order to adapt performances to different link conditions. 
 
-The type of MODCOD used in each frame has an impact in the amount of data transmitted, and in the minimum SNR needed for QEF decoding (refer to the [link budget](/physical/link-characteristics/link-budget) page for more information).
+The type of MODCOD used in each frame has an impact in the amount of data transmitted, and in the minimum SNR needed for QEF decoding (refer to the [link budget](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/link-budget) page for more information).
 
 By default, OpenSAND implements the exact same MODCODs used by DVB-S2 and DVB-RCS2 (and DVB-RCS), but they can be configured by the user. Three schemes of MODCOD utilization on the forward link are available in OpenSAND:
 
-- [Constant Coding and Modulation (CCM)](/physical/fade-mitigation-techniques/ccm): The MODCOD is constant during the simulation.
-- [Variable Coding and Modulation (VCM)](/physical/fade-mitigation-techniques/vcm): More than one MODCOD is used during the simulation, depending on the QoS FIFO used.
-- [Adaptive Coding and Modulation (ACM)](/physical/fade-mitigation-techniques/acm): MODCOD is changed dynamically in order to minimize the packet losses.
+- [Constant Coding and Modulation (CCM)](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/ccm): The MODCOD is constant during the simulation.
+- [Variable Coding and Modulation (VCM)](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/vcm): More than one MODCOD is used during the simulation, depending on the QoS FIFO used.
+- [Adaptive Coding and Modulation (ACM)](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/acm): MODCOD is changed dynamically in order to minimize the packet losses.
 
 On the return link, different MODCODs are available depending on the type of access used (DAMA, Slotted Aloha or SCPC).
 
 ## OpenSAND Exploitation
 
-In OpenSAND, each [carrier](/physical/radio-ressources/carriers-and-categories) can have a different MODCOD configuration. By default, each forward link carrier uses Adaptive Coding and Modulation (ACM), but it can be changed from the Carrier configuration window, by clicking the `Configure` button. A window will pop-up, with three different choices of (`Access Type`) for this carrier at the left:
+In OpenSAND, each [carrier](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/radio-ressources/carriers-and-categories) can have a different MODCOD configuration. By default, each forward link carrier uses Adaptive Coding and Modulation (ACM), but it can be changed from the Carrier configuration window, by clicking the `Configure` button. A window will pop-up, with three different choices of (`Access Type`) for this carrier at the left:
 
-- [ACM](/physical/fade-mitigation-techniques/acm)
-- [VCM](/physical/fade-mitigation-techniques/vcm)
-- [CCM](/physical/fade-mitigation-techniques/ccm)
+- [ACM](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/acm)
+- [VCM](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/vcm)
+- [CCM](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/ccm)
 
 Depending on the `Access Type` chosen, you may choose only one, or many of the available MODCODs to be used in this carrier.
 
 On the return link, the MODCODs used depend on the type of multiple access used:
 
-- [DAMA](/access/multiple-access/dama) (by default).
-- [Slotted Aloha](/access/multiple-access/slotted-aloha-crdsa).
-- [SCPC](/access/multiple-access/scpc).
+- [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) (by default).
+- [Slotted Aloha](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/slotted-aloha-crdsa).
+- [SCPC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/scpc).
 
 ### Probes
 
@@ -43,6 +43,6 @@ There are several probes that allow to keep track of the evolution of the MODCOD
 
 MODCODs are used both in the Block Physical Layer and Block DVB. The MODCOD ID used to encode a packet (BBFrame and RCS Bursts) is carried in its header.
 
-In the Block Physical Layer, the Es/N0 of arriving packets is compared against the Es/N0 needed for QEF decoding (which depends on the MODCOD, and is defined in the MODCOD definition file), only when attenuation is enabled (see [link budget](/physical/link-characteristics/link-budget) page).
+In the Block Physical Layer, the Es/N0 of arriving packets is compared against the Es/N0 needed for QEF decoding (which depends on the MODCOD, and is defined in the MODCOD definition file), only when attenuation is enabled (see [link budget](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/link-budget) page).
 
 In the Block DVB, the MODCOD to use for a packet is defined (depending on whether ACM, VCM or CCM is used) and its ID is stored in the header.

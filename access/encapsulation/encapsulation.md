@@ -2,12 +2,12 @@
 
 [[_TOC_]]
 
-Inspired from the [DVB-S2](/access/general/dvb-s2) and [DVB-RCS2](/access/general/dvb-rcs2) standards, OpenSAND uses different encapsulation mechanism in order to transport network packets (either IP packets or Ethernet frames) on the BBFrame and DVB burst payloads.
+Inspired from the [DVB-S2](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/general/dvb-s2) and [DVB-RCS2](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/general/dvb-rcs2) standards, OpenSAND uses different encapsulation mechanism in order to transport network packets (either IP packets or Ethernet frames) on the BBFrame and DVB burst payloads.
 
 OpenSAND uses different protocols depending on the standard. The available protocols are:
 
-- [GSE](/access/encapsulation/gse): available for use on the forward link with DVB-S2.
-- [RLE](/access/encapsulation/rle): available for use on the return link (or uplink and downlink in regenerative mode) with DVB-RCS2.
+- [GSE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/gse): available for use on the forward link with DVB-S2.
+- [RLE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/rle): available for use on the return link (or uplink and downlink in regenerative mode) with DVB-RCS2.
 
 ## OpenSAND exploitation
 

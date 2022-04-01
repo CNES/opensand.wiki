@@ -4,9 +4,9 @@
 
 In OpenSAND, entities emulate one or more elements found in real-life satellite telecommunication systems. In OpenSAND, three entities are defined:
 
-- the [Satellite (SAT)](/system/satcom-entities/sat), that emulates the functionalities of a transparent or regenerative satellite.
-- the [Gateway (GW)](/system/satcom-entities/gw), that emulate functionalities of DVB-S2/RCS2-like gateways and NCCs.
-- the [Satellite terminals (STW)](/system/satcom-entities/st), that emulate functionalities of DVB-RCS2-like user terminals.
+- the [Satellite (SAT)](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/sat), that emulates the functionalities of a transparent or regenerative satellite.
+- the [Gateway (GW)](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/gw), that emulate functionalities of DVB-S2/RCS2-like gateways and NCCs.
+- the [Satellite terminals (STW)](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/st), that emulate functionalities of DVB-RCS2-like user terminals.
 
 ## OpenSAND Exploitation
 

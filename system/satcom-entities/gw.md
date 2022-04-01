@@ -29,15 +29,15 @@ The GW is composed of the blocks pictured in the image at the right.
 
 ### Lan Adaptation block
 
-The Lan Adaptation block provides an interface between network packets arriving from the LAN, and the DVB block. OpenSAND supports [IP](/network/external-network/ip) and [Ethernet](/network/external-network/ethernet) network packets.
+The Lan Adaptation block provides an interface between network packets arriving from the LAN, and the DVB block. OpenSAND supports [IP](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/external-network/ip) and [Ethernet](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/external-network/ethernet) network packets.
 
-This block also supports the utilization of plugins, such as [ROHC](/network/optimization/rohc).
+This block also supports the utilization of plugins, such as [ROHC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/optimization/rohc).
 
 The GW shares the same Lan Adaptation Block as the ST. Be careful, any change to this code will affect both entities.
 
 ### Encapsulation block
 
-The Encapsulation block implements the encapsulation of packets transmitted by the gateway, and the desencapsulation of received packets. The supported encapsulation protocols are [GSE](/access/encapsulation/gse), [RLE](/access/encapsulation/rle), although protocols with variable length may be encapsulated in the DVB block (e.g. RLE and GSE). Only the protocols supported by the standard are used. 
+The Encapsulation block implements the encapsulation of packets transmitted by the gateway, and the desencapsulation of received packets. The supported encapsulation protocols are [GSE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/gse), [RLE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/rle), although protocols with variable length may be encapsulated in the DVB block (e.g. RLE and GSE). Only the protocols supported by the standard are used. 
 
 The GW shares the same Encapsulation Block as the ST. Be careful, any change to this code will affect both entities. Regenerative SATs use a different version of this block.
 
@@ -45,19 +45,19 @@ The GW shares the same Encapsulation Block as the ST. Be careful, any change to 
 
 The DVB block implements DVB-like access layer mechanisms, including:
 
-- handling of [DVB-like signaling](/access/signaling/signaling).
+- handling of [DVB-like signaling](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/signaling).
 - handling logon requests of associated terminals.
 - desencapsulation of received RCS2/RCS-like bursts, and encapsulation of BBFrames. 
-- encapsulation of variable length protocols ([RLE](/access/encapsulation/rle) and [GSE](/access/encapsulation/gse)).
-- management of radio resources: [carriers](/physical/radio-ressources/carriers-and-categories), spots and [categories](/physical/radio-ressources/carriers-and-categories).
-- handling of capacity requests from terminals ([DAMA](/access/multiple-access/dama)), and [Constant Rate Allocation](/access/radio-ressource-management/cra)).
-- handling of [random multiple Access](/access/multiple-access/multiple-access) techniques ([Slotted Aloha](/access/multiple-access/slotted-aloha-crdsa) and [CRDSA](/access/multiple-access/slotted-aloha-crdsa)).
-- handling of [Fade Mitigation Techniques](/physical/fade-mitigation-techniques/modulation-and-coding) (e.g. variable MODCOD).
-- packet scheduling with [QoS](/network/optimization/qos) functionalities.
+- encapsulation of variable length protocols ([RLE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/rle) and [GSE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/gse)).
+- management of radio resources: [carriers](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/radio-ressources/carriers-and-categories), spots and [categories](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/radio-ressources/carriers-and-categories).
+- handling of capacity requests from terminals ([DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama)), and [Constant Rate Allocation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/cra)).
+- handling of [random multiple Access](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/multiple-access) techniques ([Slotted Aloha](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/slotted-aloha-crdsa) and [CRDSA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/slotted-aloha-crdsa)).
+- handling of [Fade Mitigation Techniques](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/modulation-and-coding) (e.g. variable MODCOD).
+- packet scheduling with [QoS](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/optimization/qos) functionalities.
 
 ### Physical Layer block
 
-The Physical Layer block simulates the physical characteristics of the link between the gateway and the satellite. The physical characteristics simulated in OpenSAND are the [propagation delay](/physical/link-characteristics/delay), and the [signal attenuation](/physical/link-characteristics/attenuation). On the GW, these characteristics are both simulated just for the link between the satellite and the gateway.
+The Physical Layer block simulates the physical characteristics of the link between the gateway and the satellite. The physical characteristics simulated in OpenSAND are the [propagation delay](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/delay), and the [signal attenuation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/attenuation). On the GW, these characteristics are both simulated just for the link between the satellite and the gateway.
 
 The GW shares the same Physical Layer Block as the GW. Be careful, any change to this code will affect both entities.
 

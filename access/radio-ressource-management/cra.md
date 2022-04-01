@@ -2,13 +2,13 @@
 
 [[_TOC_]]
 
-Constant Rate Allocation (CRA) is one of the types of allocation available in OpenSAND (consult the [DAMA](/access/multiple-access/dama) page for more information).
+Constant Rate Allocation (CRA) is one of the types of allocation available in OpenSAND (consult the [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) page for more information).
 
 A terminal is allocated the CRA capacity on each allocation loop, without the need of making capacity requests.
 
 ## OpenSAND exploitation
 
-If a terminal is used configured to use DAMA (refer to the [DAMA](/access/multiple-access/dama) page for more information), then it will always use CRA, up to the capacity specified by `constant_rate_allocation`. This value can be configured in the `dvb_rcs_tal` section of the terminal configuration, on the `Advanced Configurations` window.
+If a terminal is used configured to use DAMA (refer to the [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) page for more information), then it will always use CRA, up to the capacity specified by `constant_rate_allocation`. This value can be configured in the `dvb_rcs_tal` section of the terminal configuration, on the `Advanced Configurations` window.
 
 By default, each terminal has a Constant Rate Allocation of 100 kbits/s.
 
