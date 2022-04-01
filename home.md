@@ -8,13 +8,13 @@ This Wiki describes the OpenSAND emulated satcom features.
 
 ## Main features of OpenSAND
 
-[System features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system-features)
+[System features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/system-features)
 
-[Access features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access-features)
+[Access features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/access-features)
 
-[Network features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network-features)
+[Network features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/network-features)
 
-[Physical features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical-features)
+[Physical features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/physical-features)
 
 ## Satcom System Overview
 
