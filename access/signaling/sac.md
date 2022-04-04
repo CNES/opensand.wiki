@@ -21,6 +21,8 @@ The user is capable of specifying the periodicity at which capacity requests (an
 
 > :warning: **The `sync_period` is not strictly the time between SACs. This value, expressed in milliseconds, is divided by the length of a DVB burst, also expressed in milliseconds, and the result rounded, in order to obtain the periodicity in number of frames.**
 
+The maximum volume request that a SAC can hold is 4080 kb.
+
 No probes exist associated to signaling messages, although some logs are emitted when a certain type of signaling message has been received/emitted. 
 
 ## OpenSAND Software Design
