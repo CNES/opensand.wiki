@@ -12,9 +12,9 @@ The NCC processes the capacity request and allocates the capacity depending on t
 
 VBDC must be enabled in the terminal configuration to allow use of this kind of allocation. Useful parameters in OpenSAND configuration are:
 
-- `sync_period_ms`: (aka OutBand Request) [SAC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/sac) sending period
-- `ret_up_frame_duration_ms`: superframe duration
-- `vbdc_max`: maximum volume that can be allocated to this terminal every `sync_period_ms`
+- `sync_period_ms`: (aka OutBand Request) [SAC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/sac) sending period, in ms
+- `ret_up_frame_duration_ms`: superframe duration, in ms
+- `vbdc_max`: maximum volume that can be allocated to this terminal, in kb/`sync_period_ms`
 
 When a terminal logs on to the NCC, it sends its `vbdc_max`, which is stored on the gateway side.
 
