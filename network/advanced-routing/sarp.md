@@ -1,6 +1,10 @@
 # Satellite Address Resolution Protocol (SARP)
 
-[[_TOC_]]
+**Table of content**
+
+- [Satellite Address Resolution Protocol (SARP)](#satellite-address-resolution-protocol--sarp-)
+    - [OpenSAND Exploitation](#opensand-exploitation)
+    - [OpenSAND Software Design](#opensand-software-design)
 
 > :warning: **TODO: This page needs to be updated**.
 
@@ -28,7 +32,7 @@ The `default` terminal ID is usually changed when forcing internet traffic from 
 
 ## OpenSAND Software Design
 
-The SARP protocol is used in the Lan Adaptation block for routing purposes: the mandatory plugins [IP](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/external-network/ip) and [Ethernet](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/external-network/ethernet) use the respective SARP table to make a link between network protocol addresses and terminal IDs.
+The SARP protocol is used in the Lan Adaptation block for routing purposes: the mandatory plugins [IP](https://github.com/CNES/opensand/wiki/ip) and [Ethernet](https://github.com/CNES/opensand/wiki/ethernet) use the respective SARP table to make a link between network protocol addresses and terminal IDs.
 
 SARP tables are implemented by the class `SarpTable`, with the following methods:
 

@@ -1,14 +1,19 @@
 # Free Capacity Allocation (FCA)
 
-[[_TOC_]]
+**Table of content**
 
-Free Capacity Allocation (FCA) is one of the types of allocation available in OpenSAND (consult the [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) page for more information).
+- [Free Capacity Allocation (FCA)](#free-capacity-allocation--fca-)
+    - [OpenSAND exploitation](#opensand-exploitation)
+        - [Probes](#probes)
+    - [OpenSAND software design](#opensand-software-design)
 
-A terminal is allocated the FCA capacity on each allocation loop if there is remaining capacity after performing the [CRA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/cra), [RBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/rbdc) and [VBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/vbdc)] allocations.
+Free Capacity Allocation (FCA) is one of the types of allocation available in OpenSAND (consult the [DAMA](https://github.com/CNES/opensand/wiki/dama) page for more information).
+
+A terminal is allocated the FCA capacity on each allocation loop if there is remaining capacity after performing the [CRA](https://github.com/CNES/opensand/wiki/cra), [RBDC](https://github.com/CNES/opensand/wiki/rbdc) and [VBDC](https://github.com/CNES/opensand/wiki/vbdc)] allocations.
 
 ## OpenSAND exploitation
 
-If a terminal is used configured to use DAMA (refer to the [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) page for more information), then it is susceptible of being allocated FCA, up to the rate specified by `fca` if there is remaining capacity during one allocation loop. This value can be configured in the `dvb_ncc` section of the gateway configuration, on the `Advanced Configurations` window.
+If a terminal is used configured to use DAMA (refer to the [DAMA](https://github.com/CNES/opensand/wiki/dama) page for more information), then it is susceptible of being allocated FCA, up to the rate specified by `fca` if there is remaining capacity during one allocation loop. This value can be configured in the `dvb_ncc` section of the gateway configuration, on the `Advanced Configurations` window.
 
 By default, each terminal has a Free Capacity Allocation of 0 kbits/s.
 

@@ -1,9 +1,9 @@
-[Home](https://gitlab.cnes.fr/opensand/opensand/-/wikis/home)
+[Home](https://github.com/CNES/opensand/wiki/home)
 
-[System features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/system-features)
+[System features](https://github.com/CNES/opensand/wiki/system-features)
 
-[Access features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/access-features)
+[Access features](https://github.com/CNES/opensand/wiki/access-features)
 
-[Network features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/network-features)
+[Network features](https://github.com/CNES/opensand/wiki/network-features)
 
-[Physical features](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/physical-features)
+[Physical features](https://github.com/CNES/opensand/wiki/physical-features)

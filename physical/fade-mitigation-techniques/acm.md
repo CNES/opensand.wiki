@@ -1,16 +1,21 @@
 # Adaptive Coding and Modulation (ACM)
 
-[[_TOC_]]
+**Table of content**
+
+- [Adaptive Coding and Modulation (ACM)](#adaptive-coding-and-modulation--acm-)
+    - [OpenSAND Exploitation](#opensand-exploitation)
+    - [OpenSAND Software Design](#opensand-software-design)
+        - [Regenerative mode](#regenerative-mode)
 
 Adaptive Coding and Modulation (ACM) is one of the three coding and modulation schemes for the forward link implemented in OpenSAND. 
 
-When using ACM, the MODCOD used in the forward link carriers changes dynamically (downlink on regenerative systems), depending on the [link budget](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/link-budget). When the attenuation is greater, more robust MODCODs are used, whereas when the attenuation is lesser, a MODCOD with more capacity is favored. This allows to maximize the link availability (in adverse conditions) and throughput (in good conditions).
+When using ACM, the MODCOD used in the forward link carriers changes dynamically (downlink on regenerative systems), depending on the [link budget](https://github.com/CNES/opensand/wiki/link-budget). When the attenuation is greater, more robust MODCODs are used, whereas when the attenuation is lesser, a MODCOD with more capacity is favored. This allows to maximize the link availability (in adverse conditions) and throughput (in good conditions).
 
 The optimal MODCOD is calculated using forward link C/N information sent back from the terminals to the gateways (or to the satellite on regenerative systems), effectively creating a control loop.
 
 ## OpenSAND Exploitation
 
-ACM is the default mode of operation in the forward link. Its use is particularly meaningful when [attenuation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/attenuation) is enabled, since the Link Budget will evolve in time.
+ACM is the default mode of operation in the forward link. Its use is particularly meaningful when [attenuation](https://github.com/CNES/opensand/wiki/attenuation) is enabled, since the Link Budget will evolve in time.
 
 ----
 
@@ -26,11 +31,11 @@ Other configurations concerning `ACM` are available. These are:
 
 ----
 
-Although ACM use is mostly meaningful when [attenuation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/attenuation) is enabled, it can also be used when it is disabled (by default, attenuation is enabled, and ACM is used without it). In this case, SNR values carried in the headers are not considered, and the MODCOD to use is defined by a simulation file.
+Although ACM use is mostly meaningful when [attenuation](https://github.com/CNES/opensand/wiki/attenuation) is enabled, it can also be used when it is disabled (by default, attenuation is enabled, and ACM is used without it). In this case, SNR values carried in the headers are not considered, and the MODCOD to use is defined by a simulation file.
 
 ----
 
-Finally, by default, OpenSAND does not use the `ACM Loop` minimal condition plugin, which is needed for a correct operation of the adaptive coding and modulation (consult the [link budget](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/link-budget) page for more information).
+Finally, by default, OpenSAND does not use the `ACM Loop` minimal condition plugin, which is needed for a correct operation of the adaptive coding and modulation (consult the [link budget](https://github.com/CNES/opensand/wiki/link-budget) page for more information).
 
 
 ## OpenSAND Software Design

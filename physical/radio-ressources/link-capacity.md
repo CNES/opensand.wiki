@@ -1,10 +1,15 @@
 # Link capacity
 
-[[_TOC_]]
+**Table of content**
 
-The capacity available on each link (Forward and Return in transparent mode, or Uplink and Downlink on regenerative mode) is determined in OpenSAND by two factors, the [carrier bandwidth](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/radio-ressources/carriers-and-categories) and the [MODCOD](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/modulation-and-coding) used: the larger the carrier bandwidth in that link is, and/or the higher the MODCODs (more performing) used are, the larger the available capacity will be (and vice-versa).
+- [Link capacity](#link-capacity)
+    - [OpenSAND Exploitation](#opensand-exploitation)
+        - [Probes](#probes)
+    - [OpenSAND Software Design](#opensand-software-design)
 
-Since the MODCOD used on each link may change dynamically (if [VCM](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/vcm) or [ACM](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/acm) coding and modulation schemes are used), the capacity will not always be the same. However, the maximum and minimum values can be calculated.
+The capacity available on each link (Forward and Return in transparent mode, or Uplink and Downlink on regenerative mode) is determined in OpenSAND by two factors, the [carrier bandwidth](https://github.com/CNES/opensand/wiki/carriers-and-categories) and the [MODCOD](https://github.com/CNES/opensand/wiki/modulation-and-coding) used: the larger the carrier bandwidth in that link is, and/or the higher the MODCODs (more performing) used are, the larger the available capacity will be (and vice-versa).
+
+Since the MODCOD used on each link may change dynamically (if [VCM](https://github.com/CNES/opensand/wiki/vcm) or [ACM](https://github.com/CNES/opensand/wiki/acm) coding and modulation schemes are used), the capacity will not always be the same. However, the maximum and minimum values can be calculated.
 
 Given a carrier symbol rate ($`R`$), the total carrier capacity ($`C`$) for a certain MODCOD ($`m`$) can be obtained as:
 
@@ -24,7 +29,7 @@ where $`BW_{effective} = R \times 1 sym^{-1}`$ is the effective bandwidth (witho
 
 ## OpenSAND Exploitation
 
-Since the $`modulated\_bits\_per\_symbol`$ and $`coding\_rate`$ values are determined by the MODCOD (fixed by the standard), the user only can change the carrier symbol rate to adjust the capacity (other than enabling/disabling different MODCODs). Refer to the [carrier](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/radio-ressources/carriers-and-categories) page for more information.
+Since the $`modulated\_bits\_per\_symbol`$ and $`coding\_rate`$ values are determined by the MODCOD (fixed by the standard), the user only can change the carrier symbol rate to adjust the capacity (other than enabling/disabling different MODCODs). Refer to the [carrier](https://github.com/CNES/opensand/wiki/carriers-and-categories) page for more information.
 
 The maximum and minimum capacities available are displayed on the `Resource Configuration` tab on the OpenSAND Manager, under each link configuration. The capacities are obtained for each category, adding the capacities of all carriers of that category.
 
@@ -46,4 +51,4 @@ On the return link, capacity probes are available for each spot and category (`S
 
 ## OpenSAND Software Design
 
-Link capacities are calculated and used when scheduling the different protocols, and their implementation is detailed on each page. Please refer to the [DVB-S2](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/general/dvb-s2) and [DVB-RCS2](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/general/dvb-rcs2) for more information.
+Link capacities are calculated and used when scheduling the different protocols, and their implementation is detailed on each page. Please refer to the [DVB-S2](https://github.com/CNES/opensand/wiki/dvb-s2) and [DVB-RCS2](https://github.com/CNES/opensand/wiki/dvb-rcs2) for more information.

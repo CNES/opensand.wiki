@@ -2,22 +2,26 @@
 
 This section describes all the system features of OpenSAND
 
-[[_TOC_]]
+**Table of content**
+
+- [System features](#system-features)
+    - [Satcom topology](#satcom-topology)
+    - [Satcom entities](#satcom-entities)
 
 ## Satcom topology
 
-[Satcom topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/satcom-topology)
+[Satcom topology](https://github.com/CNES/opensand/wiki/satcom-topology)
 
-[Star topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/star)
+[Star topology](https://github.com/CNES/opensand/wiki/star)
 
-[Mesh topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/mesh)
+[Mesh topology](https://github.com/CNES/opensand/wiki/mesh)
 
 ## Satcom entities
 
-[Satcom entities](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/satcom-entities)
+[Satcom entities](https://github.com/CNES/opensand/wiki/satcom-entities)
 
-[Gateway](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/gw)
+[Gateway](https://github.com/CNES/opensand/wiki/gw)
 
-[Satellite](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/sat)
+[Satellite](https://github.com/CNES/opensand/wiki/sat)
 
-[Terminal](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/st)
+[Terminal](https://github.com/CNES/opensand/wiki/st)

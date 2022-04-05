@@ -1,6 +1,10 @@
 # SAC
 
-[[_TOC_]]
+**Table of content**
+
+- [SAC](#sac)
+    - [OpenSAND Exploitation](#opensand-exploitation)
+    - [OpenSAND Software Design](#opensand-software-design)
 
 SAC (Satellite Access Control) messages are implemented in OpenSAND to allow the terminals perform capacity requests to the gateway.
 
@@ -9,9 +13,9 @@ SAC messages are sent periodically (in the Out of Band Request, OBR, slot of eac
 - The ST sends the SAC message towards the SAT using a dedicated carrier for control messages.
 - The SAT broadcasts the SAC message on a dedicated control carrier to the corresponding GW/Spot.
 
-When sending a SAT, the ST includes the capacities to be requested to the gateway, calculated by the Dama Agent entity in the satellite terminal. The capacity request types can be either [RBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/rbdc) or [VBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/vbdc).
+When sending a SAT, the ST includes the capacities to be requested to the gateway, calculated by the Dama Agent entity in the satellite terminal. The capacity request types can be either [RBDC](https://github.com/CNES/opensand/wiki/rbdc) or [VBDC](https://github.com/CNES/opensand/wiki/vbdc).
 
-SAC messages are used also to communicate the gateway the C/N measured on the forward link, needed to implement an [Adaptive Coding and Modulation (ACM)](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/acm) scheme.
+SAC messages are used also to communicate the gateway the C/N measured on the forward link, needed to implement an [Adaptive Coding and Modulation (ACM)](https://github.com/CNES/opensand/wiki/acm) scheme.
 
 > :warning: **In OpenSAND SAC messages are not affected by attenuation, so they are never lost. They carry, however, C/N information that is used by the ACM loop.**
 

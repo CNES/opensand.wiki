@@ -1,10 +1,14 @@
 # Carriers and Categories
 
-[[_TOC_]]
+**Table of content**
+
+- [Carriers and Categories](#carriers-and-categories)
+    - [OpenSAND Exploitation](#opensand-exploitation)
+    - [OpenSAND Software Design](#opensand-software-design)
 
 Like in a real DVB-S2/RCS2 system, OpenSAND supports the use of multiple carriers to transmit data, both on the forward and return links. 
 
-The use of different carriers allows the user to aggregate bandwidth, and specify different configurations (carrier bandwidth, supported [MODCOD](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/modulation-and-coding), etc.).
+The use of different carriers allows the user to aggregate bandwidth, and specify different configurations (carrier bandwidth, supported [MODCOD](https://github.com/CNES/opensand/wiki/modulation-and-coding), etc.).
 
 One of the possible carrier configurations is the category, which allows to emulate different types of subscriptions: STs are associated to a specific category, and only use carriers associated to that category (e.g. Standard and Premium).
 
@@ -22,11 +26,11 @@ The carriers of each band can be configured by clicking in the `Parameters` butt
 - **Number of carrier**: the number of identical carriers with this configuration.
 - **Carrier group**: the category associated to this carrier.
 
-The available [MODCOD](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/modulation-and-coding) and return access type (only Return band) for that carrier can be selected. Only traffic using the selected access type will be transmitted on this carrier. There are three access types available:
+The available [MODCOD](https://github.com/CNES/opensand/wiki/modulation-and-coding) and return access type (only Return band) for that carrier can be selected. Only traffic using the selected access type will be transmitted on this carrier. There are three access types available:
 
-- [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) (by default).
-- [Slotted Aloha](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/slotted-aloha-crdsa).
-- [SCPC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/scpc).
+- [DAMA](https://github.com/CNES/opensand/wiki/dama) (by default).
+- [Slotted Aloha](https://github.com/CNES/opensand/wiki/slotted-aloha-crdsa).
+- [SCPC](https://github.com/CNES/opensand/wiki/scpc).
 
 Roll-off factor can be configured globally for all the sub carriers, and will impact the calculation of the total occupied bandwidth. The default value is 0.25.
 
@@ -38,4 +42,4 @@ Carrier and category configuration is used by the Block DVB.
 
 In particular, the parsing of the configuration is done by the class `DvbChannel`, when initializing the bands. This process outputs the configuration for each available category, with its symbol rate, and the carriers groups associated to this category (including their available MODCODs and symbol rates).
 
-The configuration for each category is used by the [Slotted Aloha](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/slotted-aloha-crdsa) or [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) algorithms, which need to know the available symbol rate in order to schedule packets.  
+The configuration for each category is used by the [Slotted Aloha](https://github.com/CNES/opensand/wiki/slotted-aloha-crdsa) or [DAMA](https://github.com/CNES/opensand/wiki/dama) algorithms, which need to know the available symbol rate in order to schedule packets.  

@@ -1,10 +1,22 @@
 # Link Budget
 
-[[_TOC_]]
+**Table of content**
+
+- [Link Budget](#link-budget)
+    - [OpenSAND Exploitation](#opensand-exploitation)
+        - [Attenuation](#attenuation)
+        - [Minimal Condition](#minimal-condition)
+            - [Constant](#constant)
+            - [ACM-Loop](#acm-loop)
+        - [Error Insertion](#error-insertion)
+        - [Clear Sky Condition](#clear-sky-condition)
+        - [Probes](#probes)
+        - [Validation](#validation)
+    - [OpenSAND Software Design](#opensand-software-design)
 
 OpenSAND implements, in the physical layer, link budget calculations to emulate the loss of packets due to attenuation.
 
-The SNR value is calculated for each leg of the communication (uplink and downlink), where it is affected by attenuation. On reception, the total SNR is calculated, and compared against a reference value, which can depend on the type of [MODCOD](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/modulation-and-coding) used. If the total SNR is below the reference, then the packet is considered lost.
+The SNR value is calculated for each leg of the communication (uplink and downlink), where it is affected by attenuation. On reception, the total SNR is calculated, and compared against a reference value, which can depend on the type of [MODCOD](https://github.com/CNES/opensand/wiki/modulation-and-coding) used. If the total SNR is below the reference, then the packet is considered lost.
 
 Link budget calculation and error emulation in OpenSAND is implemented by four different sub-systems:
 
@@ -29,7 +41,7 @@ The obtained $`SNR_{TOTAL}`$ value is compared to the minimal condition threshol
 
 ## OpenSAND Exploitation
 
-Although the Link Budget calculation is always performed for every packet, it is only relevant when [attenuation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/attenuation) is enabled.
+Although the Link Budget calculation is always performed for every packet, it is only relevant when [attenuation](https://github.com/CNES/opensand/wiki/attenuation) is enabled.
 
 Link Budget is configured through the different blocks that form part of it:
 
@@ -42,7 +54,7 @@ Each of these components can be configured for the uplink and downlink of every 
 
 ### Attenuation
 
-Refer to the [attenuation page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/attenuation) for more information about the configuration and use of the attenuation. 
+Refer to the [attenuation page](https://github.com/CNES/opensand/wiki/attenuation) for more information about the configuration and use of the attenuation. 
 
 ### Minimal Condition
 
@@ -107,4 +119,4 @@ All of the Link Budget subsystems are implemented in the Physical Layer Block. S
 
 All functions related to minimal condition and error insertion, are performed on the Upward channel (receiving side of STs and GWs) of the Physical Layer Block. On the Downward channel, the SNR of packets being sent is calculated. Since all configurations related to attenuation, minimal condition, error insertion, and clear sky condition are performed only on ST and GW hosts, the satellite does not intervene in the calculation of the link budget.
 
-Refer to the [attenuation page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/attenuation) for more information about the implementation of the attenuation sub-system.
+Refer to the [attenuation page](https://github.com/CNES/opensand/wiki/attenuation) for more information about the implementation of the attenuation sub-system.

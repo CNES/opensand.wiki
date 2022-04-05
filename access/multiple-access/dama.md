@@ -1,19 +1,24 @@
 # DAMA
 
-[[_TOC_]]
+**Table of content**
 
-Demand Assigned Multiple Access (DAMA) is one of the [multiple access](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/multiple-access) schemes implemented in OpenSAND. The implemented DAMA mechanisms are heavily inspired on the ones described by the [DVB-RCS2](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/general/dvb-rcs2) standards, albeit with several simplifications.
+- [DAMA](#dama)
+    - [OpenSAND exploitation](#opensand-exploitation)
+        - [Probes](#probes)
+    - [OpenSAND software design](#opensand-software-design)
+
+Demand Assigned Multiple Access (DAMA) is one of the [multiple access](https://github.com/CNES/opensand/wiki/multiple-access) schemes implemented in OpenSAND. The implemented DAMA mechanisms are heavily inspired on the ones described by the [DVB-RCS2](https://github.com/CNES/opensand/wiki/dvb-rcs2) standards, albeit with several simplifications.
 
 With DAMA, terminals request resources to the gateways depending on their need, which allocates dedicated slots in return. Thus, there is no contention when accessing the shared medium with this mechanism. 
 
 There are four types of allocations in OpenSAND:
 
-- [CRA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/cra), or Constant Rate Allocation
-- [RBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/rbdc), or Rata-Based Dynamic Capacity
-- [VBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/vbdc), or Volume-Based Dynamic Capacity
-- [FCA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/fca), or Free Capacity Allocation
+- [CRA](https://github.com/CNES/opensand/wiki/cra), or Constant Rate Allocation
+- [RBDC](https://github.com/CNES/opensand/wiki/rbdc), or Rata-Based Dynamic Capacity
+- [VBDC](https://github.com/CNES/opensand/wiki/vbdc), or Volume-Based Dynamic Capacity
+- [FCA](https://github.com/CNES/opensand/wiki/fca), or Free Capacity Allocation
 
-CRA and FCA allocations do not require the terminal to make requests. RBDC and VBDC, however, require the terminal to make explicit requests. These requests are carried in OpenSAND using [SAC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/sac) messages.
+CRA and FCA allocations do not require the terminal to make requests. RBDC and VBDC, however, require the terminal to make explicit requests. These requests are carried in OpenSAND using [SAC](https://github.com/CNES/opensand/wiki/sac) messages.
 
 ## OpenSAND exploitation
 
@@ -25,7 +30,7 @@ DAMA is used for a type of traffic on the return link if its associated FIFO (on
 - `DAMA_VBDC`: VBDC is enabled for this type of traffic.
 - `DAMA_CRA`: no RBDC nor VBDC is enabled for this type of traffic.
 
-Also, for the terminal to be able to transmit data using DAMA, there must be at least one carrier on the return link dedicated for this access type (consult the [carriers page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/radio-ressources/carriers-and-categories) for more information).
+Also, for the terminal to be able to transmit data using DAMA, there must be at least one carrier on the return link dedicated for this access type (consult the [carriers page](https://github.com/CNES/opensand/wiki/carriers-and-categories) for more information).
 
 The available capacity for each type of allocation can be configured in the `dvb_rcs_tal` section of the terminal configuration on the `Advanced Configuration` window (some parameters are located in the `dvb_ncc` section of the gateway configuration):
 

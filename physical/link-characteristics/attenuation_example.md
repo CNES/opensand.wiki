@@ -1,8 +1,13 @@
 # Examples of signal attenuation
 
-[[_TOC_]]
+**Table of content**
 
-This page provides examples on how to use the [signal attenuation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/attenuation) feature in OpenSAND to emulate various systems.  
+- [Examples of signal attenuation](#examples-of-signal-attenuation)
+    - [Rail channel with 3 meters antenna](#rail-channel-with-3-meters-antenna)
+    - [Rail channel with 2 meters antenna](#rail-channel-with-2-meters-antenna)
+    - [Suburban LMS channel](#suburban-lms-channel)
+
+This page provides examples on how to use the [signal attenuation](https://github.com/CNES/opensand/wiki/attenuation) feature in OpenSAND to emulate various systems.  
 
 ## Rail channel with 3 meters antenna
 
@@ -14,7 +19,7 @@ This results in a required a MODCOD of QPSK2/9 for a normal frame then composed 
 
 <a href="/physical/link-characteristics/data/errorframes_qpsk_2_9_0db_snr_canalferro_3m_converted.csv" download="errorframes_qpsk_2_9_0db_snr_canalferro_3m_converted.csv">Download rail channel with 3 meters antenna</a>
 
-![Rail channel with 3 meters antenna](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/images/errorframes_qpsk_2_9_0db_snr_canalferro_3m.png)
+![Rail channel with 3 meters antenna](https://github.com/CNES/opensand/wiki/physical/link-characteristics/images/errorframes_qpsk_2_9_0db_snr_canalferro_3m.png)
 
 These results have been obtained with CNES SMILE project. The traces format has been adaptated by Bastien Tauran with CNES R&T funding. 
 
@@ -28,7 +33,7 @@ This results in a required a MODCOD of QPSK7/15 for a short frame then composed 
 
 <a href="/physical/link-characteristics/data/errorframes_qpsk_7_15_8db_snr_canalferro_2m_converted.csv" download="errorframes_qpsk_7_15_8db_snr_canalferro_2m_converted.csv">Download rail channel with 2 meters antenna</a>
 
-![Rail channel with 2 meters antenna](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/images/errorframes_qpsk_7_15_8db_snr_canalferro_2m.png)
+![Rail channel with 2 meters antenna](https://github.com/CNES/opensand/wiki/physical/link-characteristics/images/errorframes_qpsk_7_15_8db_snr_canalferro_2m.png)
 
 These results have been obtained with CNES SMILE project. The traces format has been adaptated by Bastien Tauran with CNES R&T funding. 
 
@@ -42,6 +47,6 @@ This results in a required a MODCOD of QPSK11/45 for a short frame then composed
 
 <a href="/physical/link-characteristics/data/errorframes_qpsk_11_45_15db_snr_canallmssub_converted.csv" download="errorframes_qpsk_11_45_15db_snr_canallmssub_converted.csv">Download suburban LMS channel</a>
 
-![Suburban LMS channel](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/images/errorframes_qpsk_11_45_15db_snr_canallmssub.png)
+![Suburban LMS channel](https://github.com/CNES/opensand/wiki/physical/link-characteristics/images/errorframes_qpsk_11_45_15db_snr_canallmssub.png)
 
 These results have been obtained with CNES SMILE project. The traces format has been adaptated by Bastien Tauran with CNES R&T funding.

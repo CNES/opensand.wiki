@@ -1,14 +1,19 @@
 # Rate Based Dynamic Capacity (RBDC)
 
-[[_TOC_]]
+**Table of content**
 
-Rate Based Dynamic Capacity (RBDC) is one of the types of allocation available in OpenSAND (consult the [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) page for more information).
+- [Rate Based Dynamic Capacity (RBDC)](#rate-based-dynamic-capacity--rbdc-)
+    - [OpenSAND exploitation](#opensand-exploitation)
+        - [Probes](#probes)
+    - [OpenSAND software design](#opensand-software-design)
 
-RBDC is a dynamically requested by the terminal to the gateway. The terminal requests the required capacity (calculated differently depending on the algorithm used) and emits a capacity request (using [SAC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/sac) messages) to the NCC for every super frame. The requests are not cumulative, and only the last request is considered by the NCC. The NCC processes the capacity request and allocates the capacity depending on the available resources (the allocated capacity may be smaller than the requested); the RBDC capacity is not guaranteed.
+Rate Based Dynamic Capacity (RBDC) is one of the types of allocation available in OpenSAND (consult the [DAMA](https://github.com/CNES/opensand/wiki/dama) page for more information).
+
+RBDC is a dynamically requested by the terminal to the gateway. The terminal requests the required capacity (calculated differently depending on the algorithm used) and emits a capacity request (using [SAC](https://github.com/CNES/opensand/wiki/sac) messages) to the NCC for every super frame. The requests are not cumulative, and only the last request is considered by the NCC. The NCC processes the capacity request and allocates the capacity depending on the available resources (the allocated capacity may be smaller than the requested); the RBDC capacity is not guaranteed.
 
 ## OpenSAND exploitation
 
-If a terminal is used configured to use DAMA (refer to the [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) page for more information), then it will use RBDC (up to the capacity specified by `max_rbdc`) for the layer 2 FIFOs configured with access type `DAMA_RBDC`. The value of `max_rbdc` can be configured in the `dvb_rcs_tal` section of the terminal configuration, on the `Advanced Configurations` window.
+If a terminal is used configured to use DAMA (refer to the [DAMA](https://github.com/CNES/opensand/wiki/dama) page for more information), then it will use RBDC (up to the capacity specified by `max_rbdc`) for the layer 2 FIFOs configured with access type `DAMA_RBDC`. The value of `max_rbdc` can be configured in the `dvb_rcs_tal` section of the terminal configuration, on the `Advanced Configurations` window.
 
 By default, each terminal has a maximum Rate Based Dynamic Capacity of 5120 kbits/s.
 

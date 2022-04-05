@@ -2,48 +2,55 @@
 
 This section describes all the access features of OpenSAND
 
-[[_TOC_]]
+**Table of content**
+
+- [Access features](#access-features)
+    - [General](#general)
+    - [Mutiple access](#mutiple-access)
+    - [Signaling](#signaling)
+    - [Encapsulation](#encapsulation)
+    - [Radio Ressource Management](#radio-ressource-management)
 
 ## General
 
-[DVB-S2](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/general/dvb-s2)
+[DVB-S2](https://github.com/CNES/opensand/wiki/dvb-s2)
 
-[DVB-RCS2](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/general/dvb-rcs2)
+[DVB-RCS2](https://github.com/CNES/opensand/wiki/dvb-rcs2)
 
 ## Mutiple access
 
-[Multiple Access](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/multiple-access)
+[Multiple Access](https://github.com/CNES/opensand/wiki/multiple-access)
 
-[DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama)
+[DAMA](https://github.com/CNES/opensand/wiki/dama)
 
-[Slotted Aloha and CRDSA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/slotted-aloha-crdsa)
+[Slotted Aloha and CRDSA](https://github.com/CNES/opensand/wiki/slotted-aloha-crdsa)
 
-[SCPC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/scpc)
+[SCPC](https://github.com/CNES/opensand/wiki/scpc)
 
 ## Signaling
 
-[Signaling](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/signaling)
+[Signaling](https://github.com/CNES/opensand/wiki/signaling)
 
-[SAC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/sac)
+[SAC](https://github.com/CNES/opensand/wiki/sac)
 
-[TTP](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/ttp)
+[TTP](https://github.com/CNES/opensand/wiki/ttp)
 
-[Logon](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/logon)
+[Logon](https://github.com/CNES/opensand/wiki/logon)
 
 ## Encapsulation
 
-[Encapsulation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/encapsulation)
+[Encapsulation](https://github.com/CNES/opensand/wiki/encapsulation)
 
-[GSE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/gse)
+[GSE](https://github.com/CNES/opensand/wiki/gse)
 
-[RLE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/rle)
+[RLE](https://github.com/CNES/opensand/wiki/rle)
 
 ## Radio Ressource Management
 
-[CRA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/cra)
+[CRA](https://github.com/CNES/opensand/wiki/cra)
 
-[RBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/rbdc)
+[RBDC](https://github.com/CNES/opensand/wiki/rbdc)
 
-[VBDC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/vbdc)
+[VBDC](https://github.com/CNES/opensand/wiki/vbdc)
 
-[FCA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/radio-ressource-management/fca)
+[FCA](https://github.com/CNES/opensand/wiki/fca)

@@ -1,15 +1,22 @@
 # Network features
 
-[[_TOC_]]
+**Table of content**
+
+- [Network features](#network-features)
+    - [LAN Interface](#lan-interface)
+    - [OpenSAND Exploitation](#opensand-exploitation)
+    - [External network](#external-network)
+    - [Advanced routing](#advanced-routing)
+    - [Optimization](#optimization)
 
 This section describes all the network features of OpenSAND.
 
 ## LAN Interface
 
-Data traffic transmitted in OpenSAND is exchanged between LAN network interfaces on [terminals](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/st) and [gateways](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-entities/gw). Network packets sent through this interfaces will be encapsulated into OpenSAND emulated satellite PDUs, and transmitted via the emulated satellite link.
+Data traffic transmitted in OpenSAND is exchanged between LAN network interfaces on [terminals](https://github.com/CNES/opensand/wiki/st) and [gateways](https://github.com/CNES/opensand/wiki/gw). Network packets sent through this interfaces will be encapsulated into OpenSAND emulated satellite PDUs, and transmitted via the emulated satellite link.
 
 OpenSAND supports Ethernet (L2) connectivity.
-In other words, it can transmits user Ethernet frames over the emulated link. Six configurations are available and are presented [gateways](https://gitlab.cnes.fr/opensand/opensand/-/blob/master/opensand-network/opensand_cli/README.md).
+In other words, it can transmits user Ethernet frames over the emulated link. Six configurations are available and are presented [gateways](https://github.com/CNES/opensand/blob/master/opensand-network/opensand_cli/README.md).
 
 Each one is also quickly explained in the following subsections. They are summarized in the following table.
 
@@ -30,16 +37,16 @@ Makefiles are available for each configuration to create the virtual interface (
 
 This section presents the six different configurations to use OpenSAND. Two of them use IP packets in input, and four of them Ethernet frames.
 
-[IP](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/external-network/ip): usecase for incoming IP packets.
+[IP](https://github.com/CNES/opensand/wiki/ip): usecase for incoming IP packets.
 
-[Ethernet](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/external-network/ethernet): usecase for incoming Ethernet frames.
+[Ethernet](https://github.com/CNES/opensand/wiki/ethernet): usecase for incoming Ethernet frames.
 
 ## Advanced routing
 
-[SARP](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/advanced-routing/sarp): this page explains the Satellite Address Resolution Protocol (SARP) mechanisms. 
+[SARP](https://github.com/CNES/opensand/wiki/sarp): this page explains the Satellite Address Resolution Protocol (SARP) mechanisms. 
 
 ## Optimization
 
-[QoS](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/optimization/qos): this page explains how to perform Quality of Service in OpenSAND.
+[QoS](https://github.com/CNES/opensand/wiki/qos): this page explains how to perform Quality of Service in OpenSAND.
 
-[ROHC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/optimization/rohc): this page presents the Robust Header Compression module in OpenSAND.
+[ROHC](https://github.com/CNES/opensand/wiki/rohc): this page presents the Robust Header Compression module in OpenSAND.

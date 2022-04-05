@@ -1,6 +1,14 @@
 # DVB-RS2
 
-[[_TOC_]]
+**Table of content**
+
+- [DVB-RS2](#dvb-rs2)
+    - [OpenSAND Exploitation](#opensand-exploitation)
+        - [Encapsulation](#encapsulation)
+        - [DVB burst Scheduling](#dvb-burst-scheduling)
+            - [Probes](#probes)
+        - [Multiple access and MODCOD](#multiple-access-and-modcod)
+    - [OpenSAND Design](#opensand-design)
 
 OpenSAND implements a protocol based on the DVB-RCS2 standard for the return link.
 
@@ -18,9 +26,9 @@ The DVB-RCS2 protocol provides the following features.
 
 ### Encapsulation
 
-The encapsulation protocol used for DVB-RCS2 is [RLE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/rle).
+The encapsulation protocol used for DVB-RCS2 is [RLE](https://github.com/CNES/opensand/wiki/rle).
 
-For more information about encapsulation, please consult the [encapsulation page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/encapsulation).
+For more information about encapsulation, please consult the [encapsulation page](https://github.com/CNES/opensand/wiki/encapsulation).
 
 ### DVB burst Scheduling
 
@@ -28,11 +36,11 @@ Every terminal has a specific DVB-RCS2 scheduler.
 Its Strict Priority algorithm associates a priority to each QoS FIFOs.
 Thus, the packets with the highest priority are sent on the first place, continuing by the following lower priority, etc.
 
-For more information, please consult the [QoS page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/network/optimization/qos).
+For more information, please consult the [QoS page](https://github.com/CNES/opensand/wiki/qos).
 
 #### Probes
 
-The probes related to the DVB-RCS2 scheduling available on OpenSAND are detailed below (other probes are detailed on their specific feature pages, for example [DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama), [MODCOD](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/modulation-and-coding), etc.):
+The probes related to the DVB-RCS2 scheduling available on OpenSAND are detailed below (other probes are detailed on their specific feature pages, for example [DAMA](https://github.com/CNES/opensand/wiki/dama), [MODCOD](https://github.com/CNES/opensand/wiki/modulation-and-coding), etc.):
 
 - **SOF interval**: Available on terminals under the `Perf` section, it shows the time (in milliseconds) passed between two Start of Frame. 
 - **Queue size** probes: Available on the terminals. They display the size of the FIFO queues at each scheduling loop. One probe exists for each queue (`AF`, `BE`, `EF`, `NM`, `SIG`). The size is displayed in `kbits` and in number of packets (packets used in the Encapsulation layer, e.g. `RLE`) inside the `packets` section.
@@ -46,15 +54,15 @@ The probes related to the DVB-RCS2 scheduling available on OpenSAND are detailed
 
 ### Multiple access and MODCOD
 
-Depending on the used multiple access method ([DAMA](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/dama) or [SCPC](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/multiple-access/scpc)), different MODCODs can be enabled.
+Depending on the used multiple access method ([DAMA](https://github.com/CNES/opensand/wiki/dama) or [SCPC](https://github.com/CNES/opensand/wiki/scpc)), different MODCODs can be enabled.
 
-This list of enabled MODCODs is defined for each return link carrier on a [star topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/star) (or downlink carrier on a [mesh topology](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/mesh)).
+This list of enabled MODCODs is defined for each return link carrier on a [star topology](https://github.com/CNES/opensand/wiki/star) (or downlink carrier on a [mesh topology](https://github.com/CNES/opensand/wiki/mesh)).
 
 In case the multiple access SCPC is selected, the protocol used is DVB-S2 and the available MODCODs are its own.
 
 The list of all DVB-RCS2 MODCODs is defined on a unique file.
 
-For more information about MODCOD, please consult the [MODCOD page](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/fade-mitigation-techniques/modulation-and-coding).
+For more information about MODCOD, please consult the [MODCOD page](https://github.com/CNES/opensand/wiki/modulation-and-coding).
 
 ## OpenSAND Design
 

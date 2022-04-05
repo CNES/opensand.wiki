@@ -1,14 +1,23 @@
 # Satellite delay
 
-[[_TOC_]]
+**Table of content**
+
+- [Satellite delay](#satellite-delay)
+    - [OpenSAND exploitation](#opensand-exploitation)
+        - [Plugins](#plugins)
+            - [Constant Delay](#constant-delay)
+            - [File Delay](#file-delay)
+        - [Probes](#probes)
+        - [Validation](#validation)
+    - [OpenSAND Software Design](#opensand-software-design)
 
 In OpenSAND, propagation delay is emulated on STs and GWs: packets arriving (upward) or departing (downward) from a ST or GW are forced to wait a certain amount of time before continuing. Each waiting time is equal to the equivalent propagation delay between the component (ST or GW) and the satellite. Thus, a data packet going from a ST to a GW will wait before exiting the ST (delay ST-SAT), and upon arrival to the GW (delay SAT-GW). By default, OpenSAND uses a constant satellite delay, emulating the propagation delay of a GEO satellite link. However, the delay can be modified, and even, a variable delay model can be used. 
 
-For more information about the delay on Satcom systems, please refer to the [Satcom system overview](https://gitlab.cnes.fr/opensand/opensand/-/wikis/home).
+For more information about the delay on Satcom systems, please refer to the [Satcom system overview](https://github.com/CNES/opensand/wiki/home).
 
 **Examples for Iridium and O3B**
 
-This wiki also provides examples [here](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/delay_example) on how the orbital satellite delay options can be used for emulating [O3B](https://gitlab.cnes.fr/opensand/opensand/-/wikishttps://en.wikipedia.org/wiki/O3b_(satellite)) and [Iridium](https://gitlab.cnes.fr/opensand/opensand/-/wikishttps://en.wikipedia.org/wiki/Iridium_satellite_constellation) constellations.
+This wiki also provides examples [here](https://github.com/CNES/opensand/wiki/delay_example) on how the orbital satellite delay options can be used for emulating [O3B](https://gitlab.cnes.fr/opensand/opensand/-/wikishttps://en.wikipedia.org/wiki/O3b_(satellite)) and [Iridium](https://gitlab.cnes.fr/opensand/opensand/-/wikishttps://en.wikipedia.org/wiki/Iridium_satellite_constellation) constellations.
 
 ## OpenSAND exploitation
 
@@ -68,4 +77,4 @@ The class that implements the FIFO queue is called `DelayFifo`, which implements
 
 The delay FIFO queue also implements a method that returns the dequeue date of the first packet. If this date has already passed, then the packet is dequeued. The periodicity at which the queue is inspected is defined by the `global.advanced.delay_timer` parameter. It should be noted that when queueing a new packet, it is always pushed to the back of the queue; if the delay is variable, then the packet with the shortest delay will not necessary be dequeued first.
 
-> :warning: **OpenSAND does not apply delay to [signaling](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/signaling) (MSG_TYPE_SOF) messages**
+> :warning: **OpenSAND does not apply delay to [signaling](https://github.com/CNES/opensand/wiki/signaling) (MSG_TYPE_SOF) messages**

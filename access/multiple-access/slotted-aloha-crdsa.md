@@ -1,5 +1,7 @@
 # Slotted Aloha and CRDSA
 
-[[_TOC_]]
+**Table of content**
+
+- [Slotted Aloha and CRDSA](#slotted-aloha-and-crdsa)
 
 TODO

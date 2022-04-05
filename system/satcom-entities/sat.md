@@ -1,10 +1,18 @@
 # Satellite (SAT)
 
-[[_TOC_]]
+**Table of content**
+
+- [Satellite (SAT)](#satellite--sat-)
+    - [OpenSAND Exploitation](#opensand-exploitation)
+    - [OpenSAND Software Design](#opensand-software-design)
+        - [Encapsulation block](#encapsulation-block)
+        - [DVB block](#dvb-block)
+        - [Physical Layer block](#physical-layer-block)
+        - [Satellite Carrier block](#satellite-carrier-block)
 
 > :warning: **TODO: This page needs to be updated**.
 
-The Satellite (SAT) is one of the three entities that form part of the core of OpenSAND. It emulates the satellite in a satellite communications system, and it can be either [transparent](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/star-topology) or [regenerative](https://gitlab.cnes.fr/opensand/opensand/-/wikis/system/satcom-topology/mesh-topology) (with on-board processing). It provides the following functionalities:
+The Satellite (SAT) is one of the three entities that form part of the core of OpenSAND. It emulates the satellite in a satellite communications system, and it can be either [transparent](https://github.com/CNES/opensand/wiki/star-topology) or [regenerative](https://github.com/CNES/opensand/wiki/mesh-topology) (with on-board processing). It provides the following functionalities:
 
 - Forwarding of BBFrames and DVB-RCS2 bursts via the emulated satellite link.
 - DVB-RCS2 burst des-encapsulation and on-board switching in regenerative satellites. 
@@ -25,7 +33,7 @@ The composition of the satellite depends on whether the transparent or regenerat
 
 ### Encapsulation block
 
-The Encapsulation block on the regenerative satellite implements limited functionalities with respect to the Encapsulation block present in the ST and GW. It implements the desencapsulation of received packets in order to perform on-board switching. The supported encapsulation protocols are [GSE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/gse)), [RLE](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/encapsulation/rle). Only the protocols supported by the standard are used. 
+The Encapsulation block on the regenerative satellite implements limited functionalities with respect to the Encapsulation block present in the ST and GW. It implements the desencapsulation of received packets in order to perform on-board switching. The supported encapsulation protocols are [GSE](https://github.com/CNES/opensand/wiki/gse)), [RLE](https://github.com/CNES/opensand/wiki/rle). Only the protocols supported by the standard are used. 
 
 **NOTE**: this block is only present on the SAT when using regenerative mode.
 
@@ -33,12 +41,12 @@ The Encapsulation block on the regenerative satellite implements limited functio
 
 The satellite DVB block implements limited functionalities of DVB-like access layer mechanisms, including:
 
-- forwarding of [DVB-like signaling](https://gitlab.cnes.fr/opensand/opensand/-/wikis/access/signaling/signaling), capacity requests, and data packets to the correct spot/GW.
+- forwarding of [DVB-like signaling](https://github.com/CNES/opensand/wiki/signaling), capacity requests, and data packets to the correct spot/GW.
 - desencapsulation of received BBFrames and RCS2/RCS-like bursts for routing purposes. 
 
 ### Physical Layer block
 
-The Physical Layer block simulates the physical characteristics of the link between the terminal and the satellite. The only physical characteristic simulated in the SAT is the [signal attenuation](https://gitlab.cnes.fr/opensand/opensand/-/wikis/physical/link-characteristics/attenuation), for the links between the satellite and gateway/terminals.
+The Physical Layer block simulates the physical characteristics of the link between the terminal and the satellite. The only physical characteristic simulated in the SAT is the [signal attenuation](https://github.com/CNES/opensand/wiki/attenuation), for the links between the satellite and gateway/terminals.
 
 ### Satellite Carrier block
 

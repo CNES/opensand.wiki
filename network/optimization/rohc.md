@@ -1,6 +1,8 @@
 # Robust Header Compression (ROHC)
 
-[[_TOC_]]
+**Table of content**
+
+- [Robust Header Compression (ROHC)](#robust-header-compression--rohc-)
 
 > :warning: **TODO: This page needs to be updated**.
 
